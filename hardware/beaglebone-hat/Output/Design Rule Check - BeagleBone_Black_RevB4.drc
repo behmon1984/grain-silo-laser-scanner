@@ -1,0 +1,408 @@
+Protel Design System Design Rule Check
+PCB File : B:\Desktop\Driver\BeagleBone_Black_RevB4.PcbDoc
+Date     : 28/10/2017
+Time     : 12:38:08 È.Ù
+
+Processing Rule : Room U_UnidirectionalOptocoupler2 (Bounding Region = (15004.9mil, 12012.572mil, 15484.9mil, 12417.572mil) (InComponentClass('U_UnidirectionalOptocoupler2'))
+Rule Violations :0
+
+Processing Rule : Room U_UnidirectionalOptocoupler3 (Bounding Region = (17629.9mil, 10852.1mil, 18009.9mil, 11257.1mil) (InComponentClass('U_UnidirectionalOptocoupler3'))
+Rule Violations :0
+
+Processing Rule : Room U_UnidirectionalOptocoupler1 (Bounding Region = (17494.9mil, 11647.1mil, 17874.9mil, 12052.1mil) (InComponentClass('U_UnidirectionalOptocoupler1'))
+Rule Violations :0
+
+Processing Rule : Short-Circuit Constraint (Allowed=No) (All),(All)
+   Violation between Track (1825mil,135mil)(1875mil,85mil)  BOTTOM and 
+                     Pad P9-23(1875mil,75mil)  Multi-Layer
+   Violation between Track (2075mil,75mil)(2125mil,125mil)  BOTTOM and 
+                     Pad P9-27(2075mil,75mil)  Multi-Layer
+Rule Violations :2
+
+Processing Rule : Un-Routed Net Constraint ( (All) )
+   Violation between Un-Routed Net Constraint: Net GND Between Track on layer TOP (2875,75mil) And Pad P9-45 (2975,75mil)
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R4_U_UnidirectionalOptocoupler2-1 (595,1590.945mil) And Pad C1_U_UnidirectionalOptocoupler2-1 (595,1857.559mil)
+   Violation between Un-Routed Net Constraint: Net GND Between Track on layer TOP (1225,920mil) And Track on layer TOP (1725,1020mil)
+Rule Violations :3
+
+Processing Rule : Clearance Constraint (Gap=3.937mil) (All),(All)
+   Violation between Track (1825mil,135mil)(1875mil,85mil)  BOTTOM and 
+                     Pad P9-23(1875mil,75mil)  Multi-Layer
+   Violation between Track (2075mil,75mil)(2125mil,125mil)  BOTTOM and 
+                     Pad P9-27(2075mil,75mil)  Multi-Layer
+Rule Violations :2
+
+Processing Rule : Power Plane Connect Rule(Direct Connect )(Expansion=20mil) (Conductor Width=10mil) (Air Gap=10mil) (Entries=4) (All)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=15.748mil) (Max=27.559mil) (Preferred=19.685mil) (All)
+Rule Violations :0
+
+Processing Rule : Height Constraint (Min=0mil) (Max=1000mil) (Prefered=500mil) (All)
+Rule Violations :0
+
+Processing Rule : Hole Size Constraint (Min=1mil) (Max=100mil) (All)
+   Violation between Hole Size Constraint (125mil > 100mil) : Pad MTG3-1(575mil,2030mil)  Multi-Layer
+   Violation between Hole Size Constraint (125mil > 100mil) : Pad MTG1-1(575mil,125mil)  Multi-Layer
+   Violation between Hole Size Constraint (125mil > 100mil) : Pad MTG2-1(3175mil,250mil)  Multi-Layer
+   Violation between Hole Size Constraint (125mil > 100mil) : Pad MTG4-1(3175mil,1900mil)  Multi-Layer
+Rule Violations :4
+
+Processing Rule : Hole To Hole Clearance (Gap=10mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=10mil) (All),(All)
+   Violation between Pad R6_U_UnidirectionalOptocoupler1-2(2990.276mil,1443.583mil)  TOP and 
+                     Pad R5_U_UnidirectionalOptocoupler1-1(2990mil,1485.473mil)  TOP
+   Violation between Pad R4_U_UnidirectionalOptocoupler1-2(3085mil,1284.528mil)  TOP and 
+                     Pad R3_U_UnidirectionalOptocoupler1-1(3085mil,1325.473mil)  TOP
+   Violation between Pad R6_U_UnidirectionalOptocoupler2-2(500.276mil,1809.055mil)  TOP and 
+                     Pad R5_U_UnidirectionalOptocoupler2-1(500mil,1850.945mil)  TOP
+   Violation between Pad R4_U_UnidirectionalOptocoupler2-2(595mil,1650mil)  TOP and 
+                     Pad R3_U_UnidirectionalOptocoupler2-1(595mil,1690.945mil)  TOP
+   Violation between Via (345mil,1940.472mil) TOP to BOTTOM and 
+                     Pad Q1_U_UnidirectionalOptocoupler2-3(372.402mil,1882.795mil)  TOP
+   Violation between Pad R4_U_UnidirectionalOptocoupler3-2(3220mil,489.528mil)  TOP and 
+                     Pad R3_U_UnidirectionalOptocoupler3-1(3220mil,530.945mil)  TOP
+   Violation between Via (2835mil,1575mil) TOP to BOTTOM and 
+                     Pad Q1_U_UnidirectionalOptocoupler1-3(2862.401mil,1517.323mil)  TOP
+   Violation between Via (1245mil,1878.74mil) TOP to BOTTOM and 
+                     Pad R25-1(1175mil,1878.74mil)  TOP
+   Violation between Pad R6_U_UnidirectionalOptocoupler3-2(3125.276mil,648.583mil)  TOP and 
+                     Pad R5_U_UnidirectionalOptocoupler3-1(3125mil,690.472mil)  TOP
+   Violation between Pad R9-1(1075mil,1849.842mil)  BOTTOM and 
+                     Pad R8-2(1075mil,1804.528mil)  BOTTOM
+   Violation between Via (2275mil,695mil) TOP to BOTTOM and 
+                     Pad R15-1(2275mil,639.528mil)  BOTTOM
+   Violation between Via (710mil,1590.472mil) TOP to BOTTOM and 
+                     Via (710mil,1655.472mil) TOP to BOTTOM
+Rule Violations :12
+
+Processing Rule : Silk To Solder Mask (Clearance=10mil) (IsPad),(All)
+   Violation between Track (580mil,70mil)(596.667mil,86.667mil)  Top Overlay and 
+                     Pad MTG1-1(575mil,125mil)  Multi-Layer
+   Violation between Track (663.333mil,86.667mil)(680mil,70mil)  Top Overlay and 
+                     Pad MTG1-1(575mil,125mil)  Multi-Layer
+   Violation between Track (596.667mil,86.667mil)(596.667mil,220mil)  Top Overlay and 
+                     Pad MTG1-1(575mil,125mil)  Multi-Layer
+   Violation between Track (663.333mil,86.667mil)(663.333mil,220mil)  Top Overlay and 
+                     Pad MTG1-1(575mil,125mil)  Multi-Layer
+   Violation between Track (563.334mil,86.667mil)(580mil,70mil)  Top Overlay and 
+                     Pad MTG1-1(575mil,125mil)  Multi-Layer
+   Violation between Track (563.334mil,86.667mil)(563.334mil,220mil)  Top Overlay and 
+                     Pad MTG1-1(575mil,125mil)  Multi-Layer
+   Violation between Track (530mil,220mil)(730mil,220mil)  Top Overlay and 
+                     Pad MTG1-1(575mil,125mil)  Multi-Layer
+   Violation between Track (480mil,630mil)(480mil,730mil)  Top Overlay and 
+                     Pad P3-3(522.52mil,680mil)  Multi-Layer
+   Violation between Track (2887.126mil,1561.22mil)(2902.874mil,1561.22mil)  Top Overlay and 
+                     Pad R2_U_UnidirectionalOptocoupler1-2(2865.472mil,1575mil)  TOP
+   Violation between Track (2887.126mil,1588.78mil)(2902.874mil,1588.78mil)  Top Overlay and 
+                     Pad R2_U_UnidirectionalOptocoupler1-2(2865.472mil,1575mil)  TOP
+   Violation between Track (2887.126mil,1561.22mil)(2902.874mil,1561.22mil)  Top Overlay and 
+                     Pad R2_U_UnidirectionalOptocoupler1-1(2924.528mil,1575mil)  TOP
+   Violation between Track (2887.126mil,1588.78mil)(2902.874mil,1588.78mil)  Top Overlay and 
+                     Pad R2_U_UnidirectionalOptocoupler1-1(2924.528mil,1575mil)  TOP
+   Violation between Track (2976.22mil,1507.126mil)(2976.22mil,1522.874mil)  Top Overlay and 
+                     Pad R5_U_UnidirectionalOptocoupler1-2(2990mil,1544.528mil)  TOP
+   Violation between Track (3003.78mil,1507.126mil)(3003.78mil,1522.874mil)  Top Overlay and 
+                     Pad R5_U_UnidirectionalOptocoupler1-2(2990mil,1544.528mil)  TOP
+   Violation between Track (2976.22mil,1507.126mil)(2976.22mil,1522.874mil)  Top Overlay and 
+                     Pad R5_U_UnidirectionalOptocoupler1-1(2990mil,1485.473mil)  TOP
+   Violation between Track (3003.78mil,1507.126mil)(3003.78mil,1522.874mil)  Top Overlay and 
+                     Pad R5_U_UnidirectionalOptocoupler1-1(2990mil,1485.473mil)  TOP
+   Violation between Track (3098.78mil,1347.126mil)(3098.78mil,1362.874mil)  Top Overlay and 
+                     Pad R3_U_UnidirectionalOptocoupler1-1(3085mil,1325.473mil)  TOP
+   Violation between Track (3071.22mil,1347.126mil)(3071.22mil,1362.874mil)  Top Overlay and 
+                     Pad R3_U_UnidirectionalOptocoupler1-1(3085mil,1325.473mil)  TOP
+   Violation between Track (3098.78mil,1347.126mil)(3098.78mil,1362.874mil)  Top Overlay and 
+                     Pad R3_U_UnidirectionalOptocoupler1-2(3085mil,1384.528mil)  TOP
+   Violation between Track (3071.22mil,1347.126mil)(3071.22mil,1362.874mil)  Top Overlay and 
+                     Pad R3_U_UnidirectionalOptocoupler1-2(3085mil,1384.528mil)  TOP
+   Violation between Track (397.126mil,1926.693mil)(412.874mil,1926.693mil)  Top Overlay and 
+                     Pad R2_U_UnidirectionalOptocoupler2-2(375.473mil,1940.472mil)  TOP
+   Violation between Track (397.126mil,1954.252mil)(412.874mil,1954.252mil)  Top Overlay and 
+                     Pad R2_U_UnidirectionalOptocoupler2-2(375.473mil,1940.472mil)  TOP
+   Violation between Track (397.126mil,1926.693mil)(412.874mil,1926.693mil)  Top Overlay and 
+                     Pad R2_U_UnidirectionalOptocoupler2-1(434.528mil,1940.472mil)  TOP
+   Violation between Track (397.126mil,1954.252mil)(412.874mil,1954.252mil)  Top Overlay and 
+                     Pad R2_U_UnidirectionalOptocoupler2-1(434.528mil,1940.472mil)  TOP
+   Violation between Track (486.221mil,1872.598mil)(486.221mil,1888.347mil)  Top Overlay and 
+                     Pad R5_U_UnidirectionalOptocoupler2-2(500mil,1910mil)  TOP
+   Violation between Track (513.78mil,1872.598mil)(513.78mil,1888.347mil)  Top Overlay and 
+                     Pad R5_U_UnidirectionalOptocoupler2-2(500mil,1910mil)  TOP
+   Violation between Track (486.221mil,1872.598mil)(486.221mil,1888.347mil)  Top Overlay and 
+                     Pad R5_U_UnidirectionalOptocoupler2-1(500mil,1850.945mil)  TOP
+   Violation between Track (513.78mil,1872.598mil)(513.78mil,1888.347mil)  Top Overlay and 
+                     Pad R5_U_UnidirectionalOptocoupler2-1(500mil,1850.945mil)  TOP
+   Violation between Track (348.78mil,1681.653mil)(348.78mil,1697.402mil)  Top Overlay and 
+                     Pad R1_U_UnidirectionalOptocoupler2-1(335mil,1660mil)  TOP
+   Violation between Track (321.221mil,1681.653mil)(321.221mil,1697.402mil)  Top Overlay and 
+                     Pad R1_U_UnidirectionalOptocoupler2-1(335mil,1660mil)  TOP
+   Violation between Track (348.78mil,1681.653mil)(348.78mil,1697.402mil)  Top Overlay and 
+                     Pad R1_U_UnidirectionalOptocoupler2-2(335mil,1719.055mil)  TOP
+   Violation between Track (321.221mil,1681.653mil)(321.221mil,1697.402mil)  Top Overlay and 
+                     Pad R1_U_UnidirectionalOptocoupler2-2(335mil,1719.055mil)  TOP
+   Violation between Track (799.409mil,1725mil)(850.591mil,1725mil)  Top Overlay and 
+                     Pad J2-1(825mil,1764.37mil)  TOP
+   Violation between Track (799.409mil,1645mil)(850.591mil,1645mil)  Top Overlay and 
+                     Pad J2-2(825mil,1685.63mil)  TOP
+   Violation between Track (799.409mil,1725mil)(850.591mil,1725mil)  Top Overlay and 
+                     Pad J2-2(825mil,1685.63mil)  TOP
+   Violation between Track (799.409mil,1645mil)(850.591mil,1645mil)  Top Overlay and 
+                     Pad J2-3(825mil,1605.63mil)  TOP
+   Violation between Track (2404.409mil,550mil)(2455.591mil,550mil)  Top Overlay and 
+                     Pad J3-1(2430mil,589.37mil)  TOP
+   Violation between Track (2404.409mil,470mil)(2455.591mil,470mil)  Top Overlay and 
+                     Pad J3-2(2430mil,510.63mil)  TOP
+   Violation between Track (2404.409mil,550mil)(2455.591mil,550mil)  Top Overlay and 
+                     Pad J3-2(2430mil,510.63mil)  TOP
+   Violation between Track (2404.409mil,470mil)(2455.591mil,470mil)  Top Overlay and 
+                     Pad J3-3(2430mil,430.63mil)  TOP
+   Violation between Track (608.78mil,1712.598mil)(608.78mil,1728.347mil)  Top Overlay and 
+                     Pad R3_U_UnidirectionalOptocoupler2-1(595mil,1690.945mil)  TOP
+   Violation between Track (581.221mil,1712.598mil)(581.221mil,1728.347mil)  Top Overlay and 
+                     Pad R3_U_UnidirectionalOptocoupler2-1(595mil,1690.945mil)  TOP
+   Violation between Track (608.78mil,1712.598mil)(608.78mil,1728.347mil)  Top Overlay and 
+                     Pad R3_U_UnidirectionalOptocoupler2-2(595mil,1750mil)  TOP
+   Violation between Track (581.221mil,1712.598mil)(581.221mil,1728.347mil)  Top Overlay and 
+                     Pad R3_U_UnidirectionalOptocoupler2-2(595mil,1750mil)  TOP
+   Violation between Track (3233.78mil,552.598mil)(3233.78mil,568.346mil)  Top Overlay and 
+                     Pad R3_U_UnidirectionalOptocoupler3-1(3220mil,530.945mil)  TOP
+   Violation between Track (3206.22mil,552.598mil)(3206.22mil,568.346mil)  Top Overlay and 
+                     Pad R3_U_UnidirectionalOptocoupler3-1(3220mil,530.945mil)  TOP
+   Violation between Track (3233.78mil,552.598mil)(3233.78mil,568.346mil)  Top Overlay and 
+                     Pad R3_U_UnidirectionalOptocoupler3-2(3220mil,590mil)  TOP
+   Violation between Track (3206.22mil,552.598mil)(3206.22mil,568.346mil)  Top Overlay and 
+                     Pad R3_U_UnidirectionalOptocoupler3-2(3220mil,590mil)  TOP
+   Violation between Track (2946.22mil,521.181mil)(2946.22mil,536.929mil)  Top Overlay and 
+                     Pad R1_U_UnidirectionalOptocoupler3-1(2960mil,499.528mil)  TOP
+   Violation between Track (2973.78mil,521.181mil)(2973.78mil,536.929mil)  Top Overlay and 
+                     Pad R1_U_UnidirectionalOptocoupler3-1(2960mil,499.528mil)  TOP
+   Violation between Track (2946.22mil,521.181mil)(2946.22mil,536.929mil)  Top Overlay and 
+                     Pad R1_U_UnidirectionalOptocoupler3-2(2960mil,558.583mil)  TOP
+   Violation between Track (2973.78mil,521.181mil)(2973.78mil,536.929mil)  Top Overlay and 
+                     Pad R1_U_UnidirectionalOptocoupler3-2(2960mil,558.583mil)  TOP
+   Violation between Track (2838.78mil,1316.181mil)(2838.78mil,1331.929mil)  Top Overlay and 
+                     Pad R1_U_UnidirectionalOptocoupler1-1(2825mil,1294.528mil)  TOP
+   Violation between Track (2811.22mil,1316.181mil)(2811.22mil,1331.929mil)  Top Overlay and 
+                     Pad R1_U_UnidirectionalOptocoupler1-1(2825mil,1294.528mil)  TOP
+   Violation between Track (2838.78mil,1316.181mil)(2838.78mil,1331.929mil)  Top Overlay and 
+                     Pad R1_U_UnidirectionalOptocoupler1-2(2825mil,1353.583mil)  TOP
+   Violation between Track (2811.22mil,1316.181mil)(2811.22mil,1331.929mil)  Top Overlay and 
+                     Pad R1_U_UnidirectionalOptocoupler1-2(2825mil,1353.583mil)  TOP
+   Violation between Track (1641.667mil,1120mil)(1641.667mil,1253.333mil)  Top Overlay and 
+                     Pad R26-1(1605mil,1165.63mil)  TOP
+   Violation between Track (1608.334mil,1120mil)(1608.334mil,1253.333mil)  Top Overlay and 
+                     Pad R26-1(1605mil,1165.63mil)  TOP
+   Violation between Track (1579.409mil,1205mil)(1630.591mil,1205mil)  Top Overlay and 
+                     Pad R26-1(1605mil,1165.63mil)  TOP
+   Violation between Track (1625mil,1270mil)(1641.667mil,1253.333mil)  Top Overlay and 
+                     Pad R26-2(1605mil,1244.37mil)  TOP
+   Violation between Track (1608.334mil,1253.333mil)(1625mil,1270mil)  Top Overlay and 
+                     Pad R26-2(1605mil,1244.37mil)  TOP
+   Violation between Track (1641.667mil,1120mil)(1641.667mil,1253.333mil)  Top Overlay and 
+                     Pad R26-2(1605mil,1244.37mil)  TOP
+   Violation between Track (1608.334mil,1120mil)(1608.334mil,1253.333mil)  Top Overlay and 
+                     Pad R26-2(1605mil,1244.37mil)  TOP
+   Violation between Track (1579.409mil,1205mil)(1630.591mil,1205mil)  Top Overlay and 
+                     Pad R26-2(1605mil,1244.37mil)  TOP
+   Violation between Track (3017.126mil,766.22mil)(3032.874mil,766.22mil)  Top Overlay and 
+                     Pad R2_U_UnidirectionalOptocoupler3-2(2995.472mil,780mil)  TOP
+   Violation between Track (3017.126mil,793.779mil)(3032.874mil,793.779mil)  Top Overlay and 
+                     Pad R2_U_UnidirectionalOptocoupler3-2(2995.472mil,780mil)  TOP
+   Violation between Track (3017.126mil,766.22mil)(3032.874mil,766.22mil)  Top Overlay and 
+                     Pad R2_U_UnidirectionalOptocoupler3-1(3054.528mil,780mil)  TOP
+   Violation between Track (3017.126mil,793.779mil)(3032.874mil,793.779mil)  Top Overlay and 
+                     Pad R2_U_UnidirectionalOptocoupler3-1(3054.528mil,780mil)  TOP
+   Violation between Track (1149.409mil,1839.37mil)(1200.591mil,1839.37mil)  Top Overlay and 
+                     Pad R25-1(1175mil,1878.74mil)  TOP
+   Violation between Track (1149.409mil,1839.37mil)(1200.591mil,1839.37mil)  Top Overlay and 
+                     Pad R25-2(1175mil,1800mil)  TOP
+   Violation between Track (1711.22mil,697.126mil)(1711.22mil,712.874mil)  Top Overlay and 
+                     Pad R5-1(1725mil,734.528mil)  TOP
+   Violation between Track (1738.78mil,697.126mil)(1738.78mil,712.874mil)  Top Overlay and 
+                     Pad R5-1(1725mil,734.528mil)  TOP
+   Violation between Track (1711.22mil,697.126mil)(1711.22mil,712.874mil)  Top Overlay and 
+                     Pad R5-2(1725mil,675.472mil)  TOP
+   Violation between Track (1738.78mil,697.126mil)(1738.78mil,712.874mil)  Top Overlay and 
+                     Pad R5-2(1725mil,675.472mil)  TOP
+   Violation between Track (3071.22mil,1247.126mil)(3071.22mil,1262.874mil)  Top Overlay and 
+                     Pad R4_U_UnidirectionalOptocoupler1-2(3085mil,1284.528mil)  TOP
+   Violation between Track (3098.78mil,1247.126mil)(3098.78mil,1262.874mil)  Top Overlay and 
+                     Pad R4_U_UnidirectionalOptocoupler1-2(3085mil,1284.528mil)  TOP
+   Violation between Track (3071.22mil,1247.126mil)(3071.22mil,1262.874mil)  Top Overlay and 
+                     Pad R4_U_UnidirectionalOptocoupler1-1(3085mil,1225.473mil)  TOP
+   Violation between Track (3098.78mil,1247.126mil)(3098.78mil,1262.874mil)  Top Overlay and 
+                     Pad R4_U_UnidirectionalOptocoupler1-1(3085mil,1225.473mil)  TOP
+   Violation between Track (3206.22mil,452.126mil)(3206.22mil,467.874mil)  Top Overlay and 
+                     Pad R4_U_UnidirectionalOptocoupler3-2(3220mil,489.528mil)  TOP
+   Violation between Track (3233.78mil,452.126mil)(3233.78mil,467.874mil)  Top Overlay and 
+                     Pad R4_U_UnidirectionalOptocoupler3-2(3220mil,489.528mil)  TOP
+   Violation between Track (3206.22mil,452.126mil)(3206.22mil,467.874mil)  Top Overlay and 
+                     Pad R4_U_UnidirectionalOptocoupler3-1(3220mil,430.473mil)  TOP
+   Violation between Track (3233.78mil,452.126mil)(3233.78mil,467.874mil)  Top Overlay and 
+                     Pad R4_U_UnidirectionalOptocoupler3-1(3220mil,430.473mil)  TOP
+   Violation between Track (581.221mil,1612.598mil)(581.221mil,1628.347mil)  Top Overlay and 
+                     Pad R4_U_UnidirectionalOptocoupler2-2(595mil,1650mil)  TOP
+   Violation between Track (608.78mil,1612.598mil)(608.78mil,1628.347mil)  Top Overlay and 
+                     Pad R4_U_UnidirectionalOptocoupler2-2(595mil,1650mil)  TOP
+   Violation between Track (581.221mil,1612.598mil)(581.221mil,1628.347mil)  Top Overlay and 
+                     Pad R4_U_UnidirectionalOptocoupler2-1(595mil,1590.945mil)  TOP
+   Violation between Track (608.78mil,1612.598mil)(608.78mil,1628.347mil)  Top Overlay and 
+                     Pad R4_U_UnidirectionalOptocoupler2-1(595mil,1590.945mil)  TOP
+   Violation between Track (3111.22mil,712.126mil)(3111.22mil,727.874mil)  Top Overlay and 
+                     Pad R5_U_UnidirectionalOptocoupler3-2(3125mil,749.528mil)  TOP
+   Violation between Track (3138.78mil,712.126mil)(3138.78mil,727.874mil)  Top Overlay and 
+                     Pad R5_U_UnidirectionalOptocoupler3-2(3125mil,749.528mil)  TOP
+   Violation between Track (3111.22mil,712.126mil)(3111.22mil,727.874mil)  Top Overlay and 
+                     Pad R5_U_UnidirectionalOptocoupler3-1(3125mil,690.472mil)  TOP
+   Violation between Track (3138.78mil,712.126mil)(3138.78mil,727.874mil)  Top Overlay and 
+                     Pad R5_U_UnidirectionalOptocoupler3-1(3125mil,690.472mil)  TOP
+   Violation between Track (486.496mil,1771.653mil)(486.496mil,1787.402mil)  Top Overlay and 
+                     Pad R6_U_UnidirectionalOptocoupler2-2(500.276mil,1809.055mil)  TOP
+   Violation between Track (514.055mil,1771.653mil)(514.055mil,1787.402mil)  Top Overlay and 
+                     Pad R6_U_UnidirectionalOptocoupler2-2(500.276mil,1809.055mil)  TOP
+   Violation between Track (486.496mil,1771.653mil)(486.496mil,1787.402mil)  Top Overlay and 
+                     Pad R6_U_UnidirectionalOptocoupler2-1(500.276mil,1750mil)  TOP
+   Violation between Track (514.055mil,1771.653mil)(514.055mil,1787.402mil)  Top Overlay and 
+                     Pad R6_U_UnidirectionalOptocoupler2-1(500.276mil,1750mil)  TOP
+   Violation between Track (3111.496mil,611.181mil)(3111.496mil,626.929mil)  Top Overlay and 
+                     Pad R6_U_UnidirectionalOptocoupler3-2(3125.276mil,648.583mil)  TOP
+   Violation between Track (3139.055mil,611.181mil)(3139.055mil,626.929mil)  Top Overlay and 
+                     Pad R6_U_UnidirectionalOptocoupler3-2(3125.276mil,648.583mil)  TOP
+   Violation between Track (3111.496mil,611.181mil)(3111.496mil,626.929mil)  Top Overlay and 
+                     Pad R6_U_UnidirectionalOptocoupler3-1(3125.276mil,589.528mil)  TOP
+   Violation between Track (3139.055mil,611.181mil)(3139.055mil,626.929mil)  Top Overlay and 
+                     Pad R6_U_UnidirectionalOptocoupler3-1(3125.276mil,589.528mil)  TOP
+   Violation between Track (2976.496mil,1406.181mil)(2976.496mil,1421.929mil)  Top Overlay and 
+                     Pad R6_U_UnidirectionalOptocoupler1-2(2990.276mil,1443.583mil)  TOP
+   Violation between Track (3004.055mil,1406.181mil)(3004.055mil,1421.929mil)  Top Overlay and 
+                     Pad R6_U_UnidirectionalOptocoupler1-2(2990.276mil,1443.583mil)  TOP
+   Violation between Track (2976.496mil,1406.181mil)(2976.496mil,1421.929mil)  Top Overlay and 
+                     Pad R6_U_UnidirectionalOptocoupler1-1(2990.276mil,1384.528mil)  TOP
+   Violation between Track (3004.055mil,1406.181mil)(3004.055mil,1421.929mil)  Top Overlay and 
+                     Pad R6_U_UnidirectionalOptocoupler1-1(2990.276mil,1384.528mil)  TOP
+   Violation between Track (2684.409mil,1455.63mil)(2735.591mil,1455.63mil)  Bottom Overlay and 
+                     Pad J1-1(2710mil,1416.26mil)  BOTTOM
+   Violation between Track (2684.409mil,1455.63mil)(2735.591mil,1455.63mil)  Bottom Overlay and 
+                     Pad J1-2(2710mil,1495mil)  BOTTOM
+   Violation between Track (2684.409mil,1535.63mil)(2735.591mil,1535.63mil)  Bottom Overlay and 
+                     Pad J1-2(2710mil,1495mil)  BOTTOM
+   Violation between Track (2684.409mil,1535.63mil)(2735.591mil,1535.63mil)  Bottom Overlay and 
+                     Pad J1-3(2710mil,1575mil)  BOTTOM
+   Violation between Track (1088.78mil,1767.126mil)(1088.78mil,1782.874mil)  Bottom Overlay and 
+                     Pad R8-2(1075mil,1804.528mil)  BOTTOM
+   Violation between Track (1061.22mil,1767.126mil)(1061.22mil,1782.874mil)  Bottom Overlay and 
+                     Pad R8-2(1075mil,1804.528mil)  BOTTOM
+   Violation between Track (1088.78mil,1767.126mil)(1088.78mil,1782.874mil)  Bottom Overlay and 
+                     Pad R8-1(1075mil,1745.473mil)  BOTTOM
+   Violation between Track (1061.22mil,1767.126mil)(1061.22mil,1782.874mil)  Bottom Overlay and 
+                     Pad R8-1(1075mil,1745.473mil)  BOTTOM
+   Violation between Track (1411.22mil,1772.126mil)(1411.22mil,1787.874mil)  Bottom Overlay and 
+                     Pad R13-1(1425mil,1750.473mil)  BOTTOM
+   Violation between Track (1438.78mil,1772.126mil)(1438.78mil,1787.874mil)  Bottom Overlay and 
+                     Pad R13-1(1425mil,1750.473mil)  BOTTOM
+   Violation between Track (1411.22mil,1772.126mil)(1411.22mil,1787.874mil)  Bottom Overlay and 
+                     Pad R13-2(1425mil,1809.528mil)  BOTTOM
+   Violation between Track (1438.78mil,1772.126mil)(1438.78mil,1787.874mil)  Bottom Overlay and 
+                     Pad R13-2(1425mil,1809.528mil)  BOTTOM
+   Violation between Track (1609.176mil,1750.312mil)(1620.311mil,1739.176mil)  Bottom Overlay and 
+                     Pad R12-1(1625.879mil,1714.121mil)  BOTTOM
+   Violation between Track (1589.689mil,1730.824mil)(1600.824mil,1719.689mil)  Bottom Overlay and 
+                     Pad R12-1(1625.879mil,1714.121mil)  BOTTOM
+   Violation between Track (1609.176mil,1750.312mil)(1620.311mil,1739.176mil)  Bottom Overlay and 
+                     Pad R12-2(1584.121mil,1755.879mil)  BOTTOM
+   Violation between Track (1589.689mil,1730.824mil)(1600.824mil,1719.689mil)  Bottom Overlay and 
+                     Pad R12-2(1584.121mil,1755.879mil)  BOTTOM
+   Violation between Track (1864.176mil,1585.312mil)(1875.311mil,1574.176mil)  Bottom Overlay and 
+                     Pad R14-2(1839.121mil,1590.879mil)  BOTTOM
+   Violation between Track (1844.689mil,1565.824mil)(1855.824mil,1554.689mil)  Bottom Overlay and 
+                     Pad R14-2(1839.121mil,1590.879mil)  BOTTOM
+   Violation between Track (1864.176mil,1585.312mil)(1875.311mil,1574.176mil)  Bottom Overlay and 
+                     Pad R14-1(1880.879mil,1549.121mil)  BOTTOM
+   Violation between Track (1844.689mil,1565.824mil)(1855.824mil,1554.689mil)  Bottom Overlay and 
+                     Pad R14-1(1880.879mil,1549.121mil)  BOTTOM
+   Violation between Track (1539.176mil,1490.312mil)(1550.311mil,1479.176mil)  Bottom Overlay and 
+                     Pad R11-1(1555.879mil,1454.121mil)  BOTTOM
+   Violation between Track (1519.689mil,1470.824mil)(1530.824mil,1459.689mil)  Bottom Overlay and 
+                     Pad R11-1(1555.879mil,1454.121mil)  BOTTOM
+   Violation between Track (1539.176mil,1490.312mil)(1550.311mil,1479.176mil)  Bottom Overlay and 
+                     Pad R11-2(1514.121mil,1495.879mil)  BOTTOM
+   Violation between Track (1519.689mil,1470.824mil)(1530.824mil,1459.689mil)  Bottom Overlay and 
+                     Pad R11-2(1514.121mil,1495.879mil)  BOTTOM
+   Violation between Track (1329.689mil,1440.824mil)(1340.824mil,1429.689mil)  Bottom Overlay and 
+                     Pad R4-2(1324.121mil,1465.879mil)  BOTTOM
+   Violation between Track (1349.176mil,1460.312mil)(1360.311mil,1449.176mil)  Bottom Overlay and 
+                     Pad R4-2(1324.121mil,1465.879mil)  BOTTOM
+   Violation between Track (1329.689mil,1440.824mil)(1340.824mil,1429.689mil)  Bottom Overlay and 
+                     Pad R4-1(1365.879mil,1424.121mil)  BOTTOM
+   Violation between Track (1349.176mil,1460.312mil)(1360.311mil,1449.176mil)  Bottom Overlay and 
+                     Pad R4-1(1365.879mil,1424.121mil)  BOTTOM
+   Violation between Track (1188.78mil,1871.496mil)(1188.78mil,1887.244mil)  Bottom Overlay and 
+                     Pad R10-2(1175mil,1908.898mil)  BOTTOM
+   Violation between Track (1161.22mil,1871.496mil)(1161.22mil,1887.244mil)  Bottom Overlay and 
+                     Pad R10-2(1175mil,1908.898mil)  BOTTOM
+   Violation between Track (1188.78mil,1871.496mil)(1188.78mil,1887.244mil)  Bottom Overlay and 
+                     Pad R10-1(1175mil,1849.842mil)  BOTTOM
+   Violation between Track (1161.22mil,1871.496mil)(1161.22mil,1887.244mil)  Bottom Overlay and 
+                     Pad R10-1(1175mil,1849.842mil)  BOTTOM
+   Violation between Track (1088.78mil,1871.496mil)(1088.78mil,1887.244mil)  Bottom Overlay and 
+                     Pad R9-2(1075mil,1908.898mil)  BOTTOM
+   Violation between Track (1061.22mil,1871.496mil)(1061.22mil,1887.244mil)  Bottom Overlay and 
+                     Pad R9-2(1075mil,1908.898mil)  BOTTOM
+   Violation between Track (1088.78mil,1871.496mil)(1088.78mil,1887.244mil)  Bottom Overlay and 
+                     Pad R9-1(1075mil,1849.842mil)  BOTTOM
+   Violation between Track (1061.22mil,1871.496mil)(1061.22mil,1887.244mil)  Bottom Overlay and 
+                     Pad R9-1(1075mil,1849.842mil)  BOTTOM
+   Violation between Track (2288.78mil,602.126mil)(2288.78mil,617.874mil)  Bottom Overlay and 
+                     Pad R15-1(2275mil,639.528mil)  BOTTOM
+   Violation between Track (2261.22mil,602.126mil)(2261.22mil,617.874mil)  Bottom Overlay and 
+                     Pad R15-1(2275mil,639.528mil)  BOTTOM
+   Violation between Track (2288.78mil,602.126mil)(2288.78mil,617.874mil)  Bottom Overlay and 
+                     Pad R15-2(2275mil,580.472mil)  BOTTOM
+   Violation between Track (2261.22mil,602.126mil)(2261.22mil,617.874mil)  Bottom Overlay and 
+                     Pad R15-2(2275mil,580.472mil)  BOTTOM
+   Violation between Track (2188.78mil,602.126mil)(2188.78mil,617.874mil)  Bottom Overlay and 
+                     Pad R6-2(2175mil,580.472mil)  BOTTOM
+   Violation between Track (2161.22mil,602.126mil)(2161.22mil,617.874mil)  Bottom Overlay and 
+                     Pad R6-2(2175mil,580.472mil)  BOTTOM
+   Violation between Track (2188.78mil,602.126mil)(2188.78mil,617.874mil)  Bottom Overlay and 
+                     Pad R6-1(2175mil,639.528mil)  BOTTOM
+   Violation between Track (2161.22mil,602.126mil)(2161.22mil,617.874mil)  Bottom Overlay and 
+                     Pad R6-1(2175mil,639.528mil)  BOTTOM
+   Violation between Track (2211.22mil,787.126mil)(2211.22mil,802.874mil)  Bottom Overlay and 
+                     Pad R7-1(2225mil,824.528mil)  BOTTOM
+   Violation between Track (2238.78mil,787.126mil)(2238.78mil,802.874mil)  Bottom Overlay and 
+                     Pad R7-1(2225mil,824.528mil)  BOTTOM
+   Violation between Track (2211.22mil,787.126mil)(2211.22mil,802.874mil)  Bottom Overlay and 
+                     Pad R7-2(2225mil,765.472mil)  BOTTOM
+   Violation between Track (2238.78mil,787.126mil)(2238.78mil,802.874mil)  Bottom Overlay and 
+                     Pad R7-2(2225mil,765.472mil)  BOTTOM
+   Violation between Track (806.221mil,362.126mil)(806.221mil,377.874mil)  Bottom Overlay and 
+                     Pad R27-1(820mil,340.473mil)  BOTTOM
+   Violation between Track (833.78mil,362.126mil)(833.78mil,377.874mil)  Bottom Overlay and 
+                     Pad R27-1(820mil,340.473mil)  BOTTOM
+   Violation between Track (806.221mil,362.126mil)(806.221mil,377.874mil)  Bottom Overlay and 
+                     Pad R27-2(820mil,399.528mil)  BOTTOM
+   Violation between Track (833.78mil,362.126mil)(833.78mil,377.874mil)  Bottom Overlay and 
+                     Pad R27-2(820mil,399.528mil)  BOTTOM
+   Violation between Track (344.409mil,359.37mil)(395.591mil,359.37mil)  Bottom Overlay and 
+                     Pad R24-2(370mil,398.74mil)  BOTTOM
+   Violation between Track (344.409mil,359.37mil)(395.591mil,359.37mil)  Bottom Overlay and 
+                     Pad R24-1(370mil,320mil)  BOTTOM
+Rule Violations :156
+
+Processing Rule : Silk to Silk (Clearance=10mil) (All),(All)
+   Violation between Text "4.7K" (1034.1mil,1917.9mil)  Top Overlay and 
+                     Track (825mil,1930mil)(3025mil,1930mil)  Top Overlay
+Rule Violations :1
+
+Processing Rule : Net Antennae (Tolerance=0mil) (All)
+   Violation between Net Antennae: Track (2075mil,75mil)(2125mil,125mil)  BOTTOM
+   Violation between Net Antennae: Track (1825mil,135mil)(1875mil,85mil)  BOTTOM
+Rule Violations :2
+
+
+Violations Detected : 182
+Time Elapsed        : 00:00:00

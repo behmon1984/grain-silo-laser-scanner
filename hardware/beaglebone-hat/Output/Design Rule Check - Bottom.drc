@@ -1,0 +1,409 @@
+Protel Design System Design Rule Check
+PCB File : B:\Desktop\Driver\Bottom.PcbDoc
+Date     : 02/10/2017
+Time     : 01:47:05 È.Ù
+
+Processing Rule : Room Bottom (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Bottom'))
+   Violation between Room Definition Between Component on TopLayer And Rule on TopLayer
+   Violation between Room Definition Between Component on TopLayer And Rule on TopLayer
+   Violation between Room Definition Between Component on TopLayer And Rule on TopLayer
+   Violation between Room Definition Between Component on TopLayer And Rule on TopLayer
+   Violation between Room Definition Between Component on TopLayer And Rule on TopLayer
+   Violation between Room Definition Between Component on TopLayer And Rule on TopLayer
+   Violation between Room Definition Between Component on TopLayer And Rule on TopLayer
+   Violation between Room Definition Between Component on TopLayer And Rule on TopLayer
+   Violation between Room Definition Between Component on TopLayer And Rule on TopLayer
+   Violation between Room Definition Between Component on TopLayer And Rule on TopLayer
+   Violation between Room Definition Between Component on TopLayer And Rule on TopLayer
+   Violation between Room Definition Between Component on TopLayer And Rule on TopLayer
+   Violation between Room Definition Between Component on TopLayer And Rule on TopLayer
+   Violation between Room Definition Between Component on TopLayer And Rule on TopLayer
+   Violation between Room Definition Between Component on TopLayer And Rule on TopLayer
+   Violation between Room Definition Between Component on TopLayer And Rule on TopLayer
+   Violation between Room Definition Between Component on TopLayer And Rule on TopLayer
+   Violation between Room Definition Between Component on TopLayer And Rule on TopLayer
+   Violation between Room Definition Between Component on TopLayer And Rule on TopLayer
+   Violation between Room Definition Between Component on TopLayer And Rule on TopLayer
+   Violation between Room Definition Between Component on TopLayer And Rule on TopLayer
+   Violation between Room Definition Between Component on TopLayer And Rule on TopLayer
+   Violation between Room Definition Between Component on TopLayer And Rule on TopLayer
+Rule Violations :23
+
+Processing Rule : Short-Circuit Constraint (Allowed=No) (All),(All)
+Rule Violations :0
+
+Processing Rule : Un-Routed Net Constraint ( (All) )
+   Violation between Un-Routed Net Constraint: Net GND Between Pad P11-14 (105.494,143.637mm) And Track on layer Bottom Layer (109.324,142.644mm)
+   Violation between Un-Routed Net Constraint: Net GND Between Track on layer Bottom Layer (80.094,143.637mm) And Pad P11-30 (85.174,143.637mm)
+   Violation between Un-Routed Net Constraint: Net GND Between Track on layer Bottom Layer (109.324,142.644mm) And Pad P11-6 (115.654,143.637mm)
+   Violation between Un-Routed Net Constraint: Net GND Between Pad P11-20 (97.874,143.637mm) And Pad P11-14 (105.494,143.637mm)
+   Violation between Un-Routed Net Constraint: Net GND Between Pad P11-25 (90.254,146.177mm) And Pad P11-20 (97.874,143.637mm)
+   Violation between Un-Routed Net Constraint: Net VCC5 Between Pad P11-4 (118.194,143.637mm) And Track on layer Bottom Layer (119.444,144.927mm)
+   Violation between Un-Routed Net Constraint: Net VDD Between Pad P11-17 (100.414,146.177mm) And Pad P11-1 (120.734,146.177mm)
+Rule Violations :7
+
+Processing Rule : Height Constraint (Min=0mm) (Max=25.4mm) (Prefered=12.7mm) (All)
+Rule Violations :0
+
+Processing Rule : Hole Size Constraint (Min=0.025mm) (Max=2.54mm) (All)
+Rule Violations :0
+
+Processing Rule : Hole To Hole Clearance (Gap=0.254mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=0.254mm) (All),(All)
+   Violation between Via (89.789mm,120.523mm) Top Layer to Bottom Layer and 
+                     Via (90.932mm,118.364mm) Top Layer to Bottom Layer
+Rule Violations :1
+
+Processing Rule : Silk To Solder Mask (Clearance=0.254mm) (IsPad),(All)
+   Violation between Track (131.826mm,95.123mm)(131.826mm,115.697mm)  Top Overlay and 
+                     Pad P3-6(133.096mm,104.427mm)  Multi-Layer
+   Violation between Track (134.366mm,95.123mm)(134.366mm,107.442mm)  Top Overlay and 
+                     Pad P3-6(133.096mm,104.427mm)  Multi-Layer
+   Violation between Track (131.826mm,95.123mm)(131.826mm,115.697mm)  Top Overlay and 
+                     Pad P3-7(133.096mm,102.427mm)  Multi-Layer
+   Violation between Track (134.366mm,95.123mm)(134.366mm,107.442mm)  Top Overlay and 
+                     Pad P3-7(133.096mm,102.427mm)  Multi-Layer
+   Violation between Track (131.826mm,95.123mm)(131.826mm,115.697mm)  Top Overlay and 
+                     Pad P3-8(133.096mm,100.427mm)  Multi-Layer
+   Violation between Track (134.366mm,95.123mm)(134.366mm,107.442mm)  Top Overlay and 
+                     Pad P3-8(133.096mm,100.427mm)  Multi-Layer
+   Violation between Track (131.826mm,95.123mm)(131.826mm,115.697mm)  Top Overlay and 
+                     Pad P3-5(133.096mm,106.427mm)  Multi-Layer
+   Violation between Track (134.366mm,95.123mm)(134.366mm,107.442mm)  Top Overlay and 
+                     Pad P3-5(133.096mm,106.427mm)  Multi-Layer
+   Violation between Track (134.366mm,107.442mm)(134.366mm,115.697mm)  Top Overlay and 
+                     Pad P3-4(133.096mm,108.427mm)  Multi-Layer
+   Violation between Track (131.826mm,95.123mm)(131.826mm,115.697mm)  Top Overlay and 
+                     Pad P3-4(133.096mm,108.427mm)  Multi-Layer
+   Violation between Track (134.366mm,107.442mm)(134.366mm,115.697mm)  Top Overlay and 
+                     Pad P3-3(133.096mm,110.427mm)  Multi-Layer
+   Violation between Track (131.826mm,95.123mm)(131.826mm,115.697mm)  Top Overlay and 
+                     Pad P3-3(133.096mm,110.427mm)  Multi-Layer
+   Violation between Track (134.366mm,107.442mm)(134.366mm,115.697mm)  Top Overlay and 
+                     Pad P3-2(133.096mm,112.427mm)  Multi-Layer
+   Violation between Track (131.826mm,95.123mm)(131.826mm,115.697mm)  Top Overlay and 
+                     Pad P3-2(133.096mm,112.427mm)  Multi-Layer
+   Violation between Track (134.366mm,107.442mm)(134.366mm,115.697mm)  Top Overlay and 
+                     Pad P3-1(133.096mm,114.427mm)  Multi-Layer
+   Violation between Track (131.826mm,95.123mm)(131.826mm,115.697mm)  Top Overlay and 
+                     Pad P3-1(133.096mm,114.427mm)  Multi-Layer
+   Violation between Track (131.826mm,95.123mm)(131.826mm,115.697mm)  Top Overlay and 
+                     Pad P3-9(133.096mm,98.427mm)  Multi-Layer
+   Violation between Track (134.366mm,95.123mm)(134.366mm,107.442mm)  Top Overlay and 
+                     Pad P3-9(133.096mm,98.427mm)  Multi-Layer
+   Violation between Track (131.826mm,95.123mm)(131.826mm,115.697mm)  Top Overlay and 
+                     Pad P3-10(133.096mm,96.427mm)  Multi-Layer
+   Violation between Track (134.366mm,95.123mm)(134.366mm,107.442mm)  Top Overlay and 
+                     Pad P3-10(133.096mm,96.427mm)  Multi-Layer
+   Violation between Track (118.872mm,94.996mm)(118.872mm,102.616mm)  Top Overlay and 
+                     Pad P5-1(117.602mm,96.266mm)  Multi-Layer
+   Violation between Track (118.872mm,94.996mm)(118.872mm,102.616mm)  Top Overlay and 
+                     Pad P5-2(117.602mm,98.806mm)  Multi-Layer
+   Violation between Track (118.872mm,94.996mm)(118.872mm,102.616mm)  Top Overlay and 
+                     Pad P5-3(117.602mm,101.346mm)  Multi-Layer
+   Violation between Track (96.139mm,109.347mm)(96.774mm,109.982mm)  Top Overlay and 
+                     Pad P7-1(95.504mm,108.077mm)  Multi-Layer
+   Violation between Track (91.694mm,109.347mm)(96.774mm,109.347mm)  Top Overlay and 
+                     Pad P7-1(95.504mm,108.077mm)  Multi-Layer
+   Violation between Text "2" (97.536mm,106.045mm)  Top Overlay and 
+                     Pad P7-2(95.504mm,105.537mm)  Multi-Layer
+   Violation between Track (91.694mm,109.347mm)(96.774mm,109.347mm)  Top Overlay and 
+                     Pad P7-3(92.964mm,108.077mm)  Multi-Layer
+   Violation between Track (54.864mm,119.634mm)(54.864mm,121.158mm)  Top Overlay and 
+                     Pad R3-2(54.864mm,118.618mm)  Multi-Layer
+   Violation between Track (54.864mm,128.778mm)(54.864mm,130.302mm)  Top Overlay and 
+                     Pad R3-1(54.864mm,131.318mm)  Multi-Layer
+   Violation between Text "4.7K" (55.626mm,130.353mm)  Top Overlay and 
+                     Pad R3-1(54.864mm,131.318mm)  Multi-Layer
+   Violation between Track (58.293mm,126.873mm)(58.293mm,128.397mm)  Top Overlay and 
+                     Pad R2-2(58.293mm,129.413mm)  Multi-Layer
+   Violation between Text "330" (59.055mm,128.448mm)  Top Overlay and 
+                     Pad R2-2(58.293mm,129.413mm)  Multi-Layer
+   Violation between Track (58.293mm,117.729mm)(58.293mm,119.253mm)  Top Overlay and 
+                     Pad R2-1(58.293mm,116.713mm)  Multi-Layer
+   Violation between Track (114.046mm,91.059mm)(114.046mm,92.583mm)  Top Overlay and 
+                     Pad R1-2(114.046mm,90.043mm)  Multi-Layer
+   Violation between Track (114.046mm,100.203mm)(114.046mm,101.727mm)  Top Overlay and 
+                     Pad R1-1(114.046mm,102.743mm)  Multi-Layer
+   Violation between Track (71.204mm,142.367mm)(122.004mm,142.367mm)  Top Overlay and 
+                     Pad P11-40(72.474mm,143.637mm)  Multi-Layer
+   Violation between Track (71.204mm,147.447mm)(122.004mm,147.447mm)  Top Overlay and 
+                     Pad P11-39(72.474mm,146.177mm)  Multi-Layer
+   Violation between Track (71.204mm,142.367mm)(122.004mm,142.367mm)  Top Overlay and 
+                     Pad P11-38(75.014mm,143.637mm)  Multi-Layer
+   Violation between Track (71.204mm,147.447mm)(122.004mm,147.447mm)  Top Overlay and 
+                     Pad P11-37(75.014mm,146.177mm)  Multi-Layer
+   Violation between Track (71.204mm,142.367mm)(122.004mm,142.367mm)  Top Overlay and 
+                     Pad P11-36(77.554mm,143.637mm)  Multi-Layer
+   Violation between Track (71.204mm,147.447mm)(122.004mm,147.447mm)  Top Overlay and 
+                     Pad P11-35(77.554mm,146.177mm)  Multi-Layer
+   Violation between Track (71.204mm,142.367mm)(122.004mm,142.367mm)  Top Overlay and 
+                     Pad P11-34(80.094mm,143.637mm)  Multi-Layer
+   Violation between Track (71.204mm,147.447mm)(122.004mm,147.447mm)  Top Overlay and 
+                     Pad P11-33(80.094mm,146.177mm)  Multi-Layer
+   Violation between Track (71.204mm,142.367mm)(122.004mm,142.367mm)  Top Overlay and 
+                     Pad P11-32(82.634mm,143.637mm)  Multi-Layer
+   Violation between Track (71.204mm,147.447mm)(122.004mm,147.447mm)  Top Overlay and 
+                     Pad P11-31(82.634mm,146.177mm)  Multi-Layer
+   Violation between Track (71.204mm,142.367mm)(122.004mm,142.367mm)  Top Overlay and 
+                     Pad P11-30(85.174mm,143.637mm)  Multi-Layer
+   Violation between Track (71.204mm,147.447mm)(122.004mm,147.447mm)  Top Overlay and 
+                     Pad P11-29(85.174mm,146.177mm)  Multi-Layer
+   Violation between Track (71.204mm,142.367mm)(122.004mm,142.367mm)  Top Overlay and 
+                     Pad P11-28(87.714mm,143.637mm)  Multi-Layer
+   Violation between Track (71.204mm,147.447mm)(122.004mm,147.447mm)  Top Overlay and 
+                     Pad P11-27(87.714mm,146.177mm)  Multi-Layer
+   Violation between Track (71.204mm,142.367mm)(122.004mm,142.367mm)  Top Overlay and 
+                     Pad P11-26(90.254mm,143.637mm)  Multi-Layer
+   Violation between Track (71.204mm,147.447mm)(122.004mm,147.447mm)  Top Overlay and 
+                     Pad P11-25(90.254mm,146.177mm)  Multi-Layer
+   Violation between Track (71.204mm,142.367mm)(122.004mm,142.367mm)  Top Overlay and 
+                     Pad P11-24(92.794mm,143.637mm)  Multi-Layer
+   Violation between Track (71.204mm,147.447mm)(122.004mm,147.447mm)  Top Overlay and 
+                     Pad P11-23(92.794mm,146.177mm)  Multi-Layer
+   Violation between Track (71.204mm,142.367mm)(122.004mm,142.367mm)  Top Overlay and 
+                     Pad P11-22(95.334mm,143.637mm)  Multi-Layer
+   Violation between Track (71.204mm,147.447mm)(122.004mm,147.447mm)  Top Overlay and 
+                     Pad P11-21(95.334mm,146.177mm)  Multi-Layer
+   Violation between Track (71.204mm,142.367mm)(122.004mm,142.367mm)  Top Overlay and 
+                     Pad P11-20(97.874mm,143.637mm)  Multi-Layer
+   Violation between Track (71.204mm,147.447mm)(122.004mm,147.447mm)  Top Overlay and 
+                     Pad P11-19(97.874mm,146.177mm)  Multi-Layer
+   Violation between Track (71.204mm,142.367mm)(122.004mm,142.367mm)  Top Overlay and 
+                     Pad P11-18(100.414mm,143.637mm)  Multi-Layer
+   Violation between Track (71.204mm,147.447mm)(122.004mm,147.447mm)  Top Overlay and 
+                     Pad P11-17(100.414mm,146.177mm)  Multi-Layer
+   Violation between Track (71.204mm,142.367mm)(122.004mm,142.367mm)  Top Overlay and 
+                     Pad P11-16(102.954mm,143.637mm)  Multi-Layer
+   Violation between Track (71.204mm,147.447mm)(122.004mm,147.447mm)  Top Overlay and 
+                     Pad P11-15(102.954mm,146.177mm)  Multi-Layer
+   Violation between Track (71.204mm,142.367mm)(122.004mm,142.367mm)  Top Overlay and 
+                     Pad P11-14(105.494mm,143.637mm)  Multi-Layer
+   Violation between Track (71.204mm,147.447mm)(122.004mm,147.447mm)  Top Overlay and 
+                     Pad P11-13(105.494mm,146.177mm)  Multi-Layer
+   Violation between Track (71.204mm,142.367mm)(122.004mm,142.367mm)  Top Overlay and 
+                     Pad P11-12(108.034mm,143.637mm)  Multi-Layer
+   Violation between Track (71.204mm,147.447mm)(122.004mm,147.447mm)  Top Overlay and 
+                     Pad P11-11(108.034mm,146.177mm)  Multi-Layer
+   Violation between Track (71.204mm,142.367mm)(122.004mm,142.367mm)  Top Overlay and 
+                     Pad P11-10(110.574mm,143.637mm)  Multi-Layer
+   Violation between Track (71.204mm,147.447mm)(122.004mm,147.447mm)  Top Overlay and 
+                     Pad P11-9(110.574mm,146.177mm)  Multi-Layer
+   Violation between Track (71.204mm,142.367mm)(122.004mm,142.367mm)  Top Overlay and 
+                     Pad P11-4(118.194mm,143.637mm)  Multi-Layer
+   Violation between Track (71.204mm,147.447mm)(122.004mm,147.447mm)  Top Overlay and 
+                     Pad P11-3(118.194mm,146.177mm)  Multi-Layer
+   Violation between Track (71.204mm,142.367mm)(122.004mm,142.367mm)  Top Overlay and 
+                     Pad P11-2(120.734mm,143.637mm)  Multi-Layer
+   Violation between Track (71.204mm,147.447mm)(122.004mm,147.447mm)  Top Overlay and 
+                     Pad P11-1(120.734mm,146.177mm)  Multi-Layer
+   Violation between Track (82.169mm,96.647mm)(82.169mm,106.807mm)  Top Overlay and 
+                     Pad P10-4(83.439mm,97.917mm)  Multi-Layer
+   Violation between Text "Wiper Drv1" (85.852mm,83.769mm)  Top Overlay and 
+                     Pad P10-4(83.439mm,97.917mm)  Multi-Layer
+   Violation between Track (82.169mm,96.647mm)(82.169mm,106.807mm)  Top Overlay and 
+                     Pad P10-3(83.439mm,100.457mm)  Multi-Layer
+   Violation between Track (82.169mm,96.647mm)(82.169mm,106.807mm)  Top Overlay and 
+                     Pad P10-2(83.439mm,102.997mm)  Multi-Layer
+   Violation between Track (82.169mm,96.647mm)(82.169mm,106.807mm)  Top Overlay and 
+                     Pad P10-1(83.439mm,105.537mm)  Multi-Layer
+   Violation between Track (123.698mm,107.157mm)(123.698mm,117.317mm)  Top Overlay and 
+                     Pad P9-4(124.968mm,108.427mm)  Multi-Layer
+   Violation between Track (123.698mm,107.157mm)(123.698mm,117.317mm)  Top Overlay and 
+                     Pad P9-3(124.968mm,110.967mm)  Multi-Layer
+   Violation between Track (123.698mm,107.157mm)(123.698mm,117.317mm)  Top Overlay and 
+                     Pad P9-2(124.968mm,113.507mm)  Multi-Layer
+   Violation between Track (123.698mm,107.157mm)(123.698mm,117.317mm)  Top Overlay and 
+                     Pad P9-1(124.968mm,116.047mm)  Multi-Layer
+   Violation between Track (111.76mm,80.645mm)(111.76mm,88.265mm)  Top Overlay and 
+                     Pad P8-5(110.49mm,86.995mm)  Multi-Layer
+   Violation between Track (111.76mm,80.645mm)(111.76mm,88.265mm)  Top Overlay and 
+                     Pad P8-3(110.49mm,84.455mm)  Multi-Layer
+   Violation between Track (111.76mm,81.28mm)(112.395mm,80.645mm)  Top Overlay and 
+                     Pad P8-1(110.49mm,81.915mm)  Multi-Layer
+   Violation between Track (111.76mm,80.645mm)(111.76mm,88.265mm)  Top Overlay and 
+                     Pad P8-1(110.49mm,81.915mm)  Multi-Layer
+   Violation between Track (68.961mm,88.519mm)(68.961mm,93.599mm)  Top Overlay and 
+                     Pad P6-2(70.231mm,89.789mm)  Multi-Layer
+   Violation between Track (68.961mm,88.519mm)(68.961mm,93.599mm)  Top Overlay and 
+                     Pad P6-1(70.231mm,92.329mm)  Multi-Layer
+   Violation between Track (123.698mm,121.793mm)(123.698mm,130.429mm)  Top Overlay and 
+                     Pad P4-1(124.968mm,129.159mm)  Multi-Layer
+   Violation between Track (126.238mm,122.174mm)(126.238mm,130.429mm)  Top Overlay and 
+                     Pad P4-1(124.968mm,129.159mm)  Multi-Layer
+   Violation between Track (123.698mm,121.793mm)(123.698mm,130.429mm)  Top Overlay and 
+                     Pad P4-2(124.968mm,127.159mm)  Multi-Layer
+   Violation between Track (126.238mm,122.174mm)(126.238mm,130.429mm)  Top Overlay and 
+                     Pad P4-2(124.968mm,127.159mm)  Multi-Layer
+   Violation between Track (123.698mm,121.793mm)(123.698mm,130.429mm)  Top Overlay and 
+                     Pad P4-3(124.968mm,125.159mm)  Multi-Layer
+   Violation between Track (126.238mm,122.174mm)(126.238mm,130.429mm)  Top Overlay and 
+                     Pad P4-3(124.968mm,125.159mm)  Multi-Layer
+   Violation between Track (123.698mm,121.793mm)(123.698mm,130.429mm)  Top Overlay and 
+                     Pad P4-4(124.968mm,123.159mm)  Multi-Layer
+   Violation between Track (126.238mm,122.174mm)(126.238mm,130.429mm)  Top Overlay and 
+                     Pad P4-4(124.968mm,123.159mm)  Multi-Layer
+   Violation between Track (134.366mm,117.221mm)(134.366mm,127.508mm)  Top Overlay and 
+                     Pad P1-9(133.096mm,118.493mm)  Multi-Layer
+   Violation between Track (131.826mm,117.221mm)(131.826mm,135.763mm)  Top Overlay and 
+                     Pad P1-9(133.096mm,118.493mm)  Multi-Layer
+   Violation between Track (131.826mm,117.221mm)(131.826mm,135.763mm)  Top Overlay and 
+                     Pad P1-1(133.096mm,134.493mm)  Multi-Layer
+   Violation between Track (134.366mm,127.508mm)(134.366mm,135.763mm)  Top Overlay and 
+                     Pad P1-1(133.096mm,134.493mm)  Multi-Layer
+   Violation between Track (131.826mm,117.221mm)(131.826mm,135.763mm)  Top Overlay and 
+                     Pad P1-2(133.096mm,132.493mm)  Multi-Layer
+   Violation between Track (134.366mm,127.508mm)(134.366mm,135.763mm)  Top Overlay and 
+                     Pad P1-2(133.096mm,132.493mm)  Multi-Layer
+   Violation between Track (131.826mm,117.221mm)(131.826mm,135.763mm)  Top Overlay and 
+                     Pad P1-3(133.096mm,130.493mm)  Multi-Layer
+   Violation between Track (134.366mm,127.508mm)(134.366mm,135.763mm)  Top Overlay and 
+                     Pad P1-3(133.096mm,130.493mm)  Multi-Layer
+   Violation between Track (131.826mm,117.221mm)(131.826mm,135.763mm)  Top Overlay and 
+                     Pad P1-4(133.096mm,128.493mm)  Multi-Layer
+   Violation between Track (134.366mm,127.508mm)(134.366mm,135.763mm)  Top Overlay and 
+                     Pad P1-4(133.096mm,128.493mm)  Multi-Layer
+   Violation between Track (134.366mm,117.221mm)(134.366mm,127.508mm)  Top Overlay and 
+                     Pad P1-5(133.096mm,126.493mm)  Multi-Layer
+   Violation between Track (131.826mm,117.221mm)(131.826mm,135.763mm)  Top Overlay and 
+                     Pad P1-5(133.096mm,126.493mm)  Multi-Layer
+   Violation between Track (134.366mm,117.221mm)(134.366mm,127.508mm)  Top Overlay and 
+                     Pad P1-8(133.096mm,120.493mm)  Multi-Layer
+   Violation between Track (131.826mm,117.221mm)(131.826mm,135.763mm)  Top Overlay and 
+                     Pad P1-8(133.096mm,120.493mm)  Multi-Layer
+   Violation between Track (134.366mm,117.221mm)(134.366mm,127.508mm)  Top Overlay and 
+                     Pad P1-7(133.096mm,122.493mm)  Multi-Layer
+   Violation between Track (131.826mm,117.221mm)(131.826mm,135.763mm)  Top Overlay and 
+                     Pad P1-7(133.096mm,122.493mm)  Multi-Layer
+   Violation between Track (134.366mm,117.221mm)(134.366mm,127.508mm)  Top Overlay and 
+                     Pad P1-6(133.096mm,124.493mm)  Multi-Layer
+   Violation between Track (131.826mm,117.221mm)(131.826mm,135.763mm)  Top Overlay and 
+                     Pad P1-6(133.096mm,124.493mm)  Multi-Layer
+   Violation between Track (70.993mm,129.794mm)(85.993mm,129.794mm)  Top Overlay and 
+                     Pad K1-1(78.613mm,128.794mm)  Multi-Layer
+   Violation between Track (63.119mm,117.729mm)(63.119mm,122.809mm)  Top Overlay and 
+                     Pad C3-1(64.389mm,118.999mm)  Multi-Layer
+   Violation between Track (65.659mm,117.729mm)(65.659mm,122.809mm)  Top Overlay and 
+                     Pad C3-1(64.389mm,118.999mm)  Multi-Layer
+   Violation between Track (63.119mm,117.729mm)(65.659mm,117.729mm)  Top Overlay and 
+                     Pad C3-1(64.389mm,118.999mm)  Multi-Layer
+   Violation between Track (63.119mm,117.729mm)(63.119mm,122.809mm)  Top Overlay and 
+                     Pad C3-2(64.389mm,121.539mm)  Multi-Layer
+   Violation between Track (65.659mm,117.729mm)(65.659mm,122.809mm)  Top Overlay and 
+                     Pad C3-2(64.389mm,121.539mm)  Multi-Layer
+   Violation between Track (63.119mm,122.809mm)(65.659mm,122.809mm)  Top Overlay and 
+                     Pad C3-2(64.389mm,121.539mm)  Multi-Layer
+   Violation between Track (109.22mm,96.393mm)(109.22mm,101.473mm)  Top Overlay and 
+                     Pad C1-1(110.49mm,100.203mm)  Multi-Layer
+   Violation between Track (109.22mm,101.473mm)(111.76mm,101.473mm)  Top Overlay and 
+                     Pad C1-1(110.49mm,100.203mm)  Multi-Layer
+   Violation between Track (111.76mm,96.393mm)(111.76mm,101.473mm)  Top Overlay and 
+                     Pad C1-1(110.49mm,100.203mm)  Multi-Layer
+   Violation between Track (109.22mm,96.393mm)(109.22mm,101.473mm)  Top Overlay and 
+                     Pad C1-2(110.49mm,97.663mm)  Multi-Layer
+   Violation between Track (109.22mm,96.393mm)(111.76mm,96.393mm)  Top Overlay and 
+                     Pad C1-2(110.49mm,97.663mm)  Multi-Layer
+   Violation between Track (111.76mm,96.393mm)(111.76mm,101.473mm)  Top Overlay and 
+                     Pad C1-2(110.49mm,97.663mm)  Multi-Layer
+   Violation between Track (57.658mm,99.187mm)(57.658mm,104.267mm)  Top Overlay and 
+                     Pad P13-1(56.388mm,100.457mm)  Multi-Layer
+   Violation between Track (57.658mm,99.187mm)(57.658mm,104.267mm)  Top Overlay and 
+                     Pad P13-2(56.388mm,102.997mm)  Multi-Layer
+   Violation between Track (57.658mm,108.077mm)(57.658mm,113.157mm)  Top Overlay and 
+                     Pad P12-2(56.388mm,111.887mm)  Multi-Layer
+   Violation between Track (57.658mm,108.077mm)(57.658mm,113.157mm)  Top Overlay and 
+                     Pad P12-1(56.388mm,109.347mm)  Multi-Layer
+Rule Violations :129
+
+Processing Rule : Silk to Silk (Clearance=0.254mm) (All),(All)
+   Violation between Text "4.7K" (55.626mm,130.353mm)  Top Overlay and 
+                     Track (54.864mm,128.778mm)(54.864mm,130.302mm)  Top Overlay
+Rule Violations :1
+
+Processing Rule : Net Antennae (Tolerance=0mm) (All)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=0.3mm) (Max=0.5mm) (Preferred=0.3mm) (All)
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=0.3mm) (All),(All)
+   Violation between Pad Q1-2(62.611mm,126.873mm)  Multi-Layer and 
+                     Pad Q1-1(62.611mm,125.603mm)  Multi-Layer
+   Violation between Pad Q1-3(62.611mm,128.143mm)  Multi-Layer and 
+                     Pad Q1-2(62.611mm,126.873mm)  Multi-Layer
+   Violation between Track (73.724mm,142.304mm)(73.724mm,144.927mm)  Bottom Layer and 
+                     Pad P11-40(72.474mm,143.637mm)  Multi-Layer
+   Violation between Track (73.724mm,142.304mm)(73.724mm,144.927mm)  Bottom Layer and 
+                     Pad P11-38(75.014mm,143.637mm)  Multi-Layer
+   Violation between Track (76.304mm,143.049mm)(76.304mm,144.887mm)  Bottom Layer and 
+                     Pad P11-38(75.014mm,143.637mm)  Multi-Layer
+   Violation between Track (76.304mm,143.049mm)(76.304mm,144.887mm)  Bottom Layer and 
+                     Pad P11-36(77.554mm,143.637mm)  Multi-Layer
+   Violation between Track (78.844mm,143.049mm)(78.844mm,144.676mm)  Bottom Layer and 
+                     Pad P11-36(77.554mm,143.637mm)  Multi-Layer
+   Violation between Track (78.844mm,143.049mm)(78.844mm,144.676mm)  Bottom Layer and 
+                     Pad P11-34(80.094mm,143.637mm)  Multi-Layer
+   Violation between Track (81.384mm,142.771mm)(81.384mm,144.887mm)  Bottom Layer and 
+                     Pad P11-34(80.094mm,143.637mm)  Multi-Layer
+   Violation between Track (81.384mm,142.771mm)(81.384mm,144.887mm)  Bottom Layer and 
+                     Pad P11-32(82.634mm,143.637mm)  Multi-Layer
+   Violation between Track (86.444mm,142.283mm)(86.444mm,143.069mm)  Bottom Layer and 
+                     Pad P11-30(85.174mm,143.637mm)  Multi-Layer
+   Violation between Track (86.444mm,143.069mm)(86.444mm,144.907mm)  Bottom Layer and 
+                     Pad P11-30(85.174mm,143.637mm)  Multi-Layer
+   Violation between Track (86.444mm,142.283mm)(86.444mm,143.069mm)  Bottom Layer and 
+                     Pad P11-28(87.714mm,143.637mm)  Multi-Layer
+   Violation between Track (86.444mm,143.069mm)(86.444mm,144.907mm)  Bottom Layer and 
+                     Pad P11-28(87.714mm,143.637mm)  Multi-Layer
+   Violation between Track (104.244mm,142.517mm)(104.244mm,144.887mm)  Bottom Layer and 
+                     Pad P11-16(102.954mm,143.637mm)  Multi-Layer
+   Violation between Track (104.244mm,142.517mm)(104.244mm,144.887mm)  Bottom Layer and 
+                     Pad P11-14(105.494mm,143.637mm)  Multi-Layer
+   Violation between Track (109.324mm,142.644mm)(109.324mm,144.927mm)  Bottom Layer and 
+                     Pad P11-12(108.034mm,143.637mm)  Multi-Layer
+   Violation between Track (109.324mm,142.644mm)(109.324mm,144.927mm)  Bottom Layer and 
+                     Pad P11-10(110.574mm,143.637mm)  Multi-Layer
+   Violation between Track (111.864mm,145.438mm)(111.864mm,147.216mm)  Bottom Layer and 
+                     Pad P11-9(110.574mm,146.177mm)  Multi-Layer
+   Violation between Track (114.404mm,142.39mm)(114.404mm,144.295mm)  Bottom Layer and 
+                     Pad P11-8(113.114mm,143.637mm)  Multi-Layer
+   Violation between Track (112.375mm,144.927mm)(113.772mm,144.927mm)  Bottom Layer and 
+                     Pad P11-8(113.114mm,143.637mm)  Multi-Layer
+   Violation between Track (112.375mm,144.927mm)(113.772mm,144.927mm)  Bottom Layer and 
+                     Pad P11-7(113.114mm,146.177mm)  Multi-Layer
+   Violation between Track (111.864mm,145.438mm)(111.864mm,147.216mm)  Bottom Layer and 
+                     Pad P11-7(113.114mm,146.177mm)  Multi-Layer
+   Violation between Track (114.404mm,142.39mm)(114.404mm,144.295mm)  Bottom Layer and 
+                     Pad P11-6(115.654mm,143.637mm)  Multi-Layer
+   Violation between Track (116.944mm,142.748mm)(116.944mm,144.399mm)  Bottom Layer and 
+                     Pad P11-6(115.654mm,143.637mm)  Multi-Layer
+   Violation between Track (114.915mm,144.927mm)(116.416mm,144.927mm)  Bottom Layer and 
+                     Pad P11-6(115.654mm,143.637mm)  Multi-Layer
+   Violation between Track (114.915mm,144.927mm)(116.416mm,144.927mm)  Bottom Layer and 
+                     Pad P11-5(115.654mm,146.177mm)  Multi-Layer
+   Violation between Track (116.944mm,142.748mm)(116.944mm,144.399mm)  Bottom Layer and 
+                     Pad P11-4(118.194mm,143.637mm)  Multi-Layer
+   Violation between Track (119.444mm,144.927mm)(119.444mm,147.51mm)  Bottom Layer and 
+                     Pad P11-3(118.194mm,146.177mm)  Multi-Layer
+   Violation between Track (119.444mm,144.927mm)(119.444mm,147.51mm)  Bottom Layer and 
+                     Pad P11-1(120.734mm,146.177mm)  Multi-Layer
+   Violation between Track (117.945mm,149.009mm)(119.444mm,147.51mm)  Bottom Layer and 
+                     Pad P11-1(120.734mm,146.177mm)  Multi-Layer
+   Violation between Track (81.978mm,140.144mm)(123.696mm,98.427mm)  Bottom Layer and 
+                     Via (106.172mm,113.792mm) Top Layer to Bottom Layer
+   Violation between Track (75.014mm,139.489mm)(75.014mm,143.637mm)  Bottom Layer and 
+                     Via (76.304mm,140.144mm) Top Layer to Bottom Layer
+   Violation between Track (77.554mm,138.346mm)(77.554mm,143.637mm)  Bottom Layer and 
+                     Via (76.304mm,140.144mm) Top Layer to Bottom Layer
+   Violation between Track (75.014mm,139.489mm)(99.06mm,115.443mm)  Bottom Layer and 
+                     Via (76.304mm,140.144mm) Top Layer to Bottom Layer
+Rule Violations :35
+
+Processing Rule : Power Plane Connect Rule(Relief Connect )(Expansion=0.508mm) (Conductor Width=0.254mm) (Air Gap=0.254mm) (Entries=4) (All)
+Rule Violations :0
+
+
+Violations Detected : 196
+Time Elapsed        : 00:00:00

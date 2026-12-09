@@ -1,0 +1,16 @@
+Output: Gerber Files
+Type  : Gerber
+From  : Variant [[No Variations]] of Project [Bottom.PrjPCB]
+   Generated File[Bottom.GBL]
+   Generated File[Bottom.GPB]
+   Generated File[Bottom.GBS]
+   Generated File[Bottom.GKO]
+   Generated File[Bottom.RUL]
+   Generated File[Bottom.EXTREP]
+   Generated File[Bottom.REP]
+
+
+Files Generated   : 7
+Documents Printed : 0
+
+Finished Output Generation At 08:49:19 Þ.Ù On 07/10/2017

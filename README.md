@@ -1,0 +1,130 @@
+# Grain Silo Laser Scanner (2015–2018)
+
+An unfinished research project: measuring how much wheat is in a steel grain silo by scanning the whole grain surface with a laser from the roof, instead of trusting a single height reading.
+
+![Zoom from the site to one silo, with the scanner on the roof](media/zoom-to-silo.gif)
+
+This repository is the archive of that project: the LabVIEW control software, the MATLAB volume code, the real point clouds from field tests in July 2017, the electronics for the last prototype, and an honest re-analysis of the results done in 2026. It never became a product. It is published to show the engineering path and what the data does and does not prove.
+
+## The problem
+
+A typical steel silo in Golestan province, Iran, holds about 3,500 t of wheat. It is 18.33 m across, with an 11.83 m cylinder and 16.81 m to the top of the roof. The grain surface is never flat. Filling forms a cone under the inlet. Emptying through the centre gate forms a funnel. Opening the side gates later cuts a trench, and wheat that sticks together ("bridging") can stand at 60°.
+
+At the time, stock was estimated in three ways:
+
+1. Empty the silo and weigh everything.
+2. Climb in and estimate by eye.
+3. **Throw stones at the wall.** An inspector throws stones at the steel wall and listens for where the sound changes. They count the wall rings below that point (about 0.9 m each) and treat the silo as a flat cylinder at that height.
+
+Single-point level sensors on the roof or wall do the same thing in electronic form: one height, one flat cylinder. A 2018 study in this project put the three methods side by side on drawn grain profiles. Stone-throwing was off by −53 % to +75 %. A single sensor near the wall was off by −24 % to +50 %, and one near the centre by −73 % to +84 %. See [docs/traditional-methods.md](docs/traditional-methods.md).
+
+The conclusion was that no single point can give the volume. You have to measure the whole surface, and do it fast, before the next load goes in or out.
+
+## Four generations
+
+| # | Idea | What happened |
+|---|------|---------------|
+| 1 | **Electromechanical plumb bob.** A motor lowers a weight on a steel cable from the roof. When the weight lands on the grain, its load leaves the cable. A spring arm detects this and stops the motor at once. The cable runs over a pulley with an encoder, so the paid-out length gives the distance to the grain. | Built with **Pangan Electronic** and installed on a steel silo. It worked, at about 2 cm accuracy. But it was slow and it measured one point. |
+| 2 | **Plumb bob on a rail.** Carry the whole unit along a lead screw across the radius and measure at several points. | Never built. The unit was too heavy for a roof-mounted lead screw. |
+| 3 | **Pan-tilt laser scanner.** Pangan Electronic built the head. A laser distance meter sits in an arm that tilts up and down. The arm is fixed to a cylinder that pans about 355°. A controller board takes angle and move commands from the PC over RS-485 and returns distances ([protocol](docs/protocol.md)). | Installed on a silo and tested several times in July 2017. All field data in this repo comes from this head. |
+| 4 | **Speed-dome mechanism plus BeagleBone Black.** The pan-tilt mechanism and boards of a CCTV speed-dome camera, bought without the camera, with the laser meter inside. A BeagleBone Black with a custom hat drives the stepper motors. | Hardware designed and built ([hardware/](hardware/)). The BeagleBone software is not in this archive. |
+
+The software for generations 3 and 4 is a LabVIEW application ([labview/](labview/)). It drives the head, collects the points and calls MATLAB code for the triangulation and volume.
+
+## How a scan works
+
+![Scan geometry](media/figures/scan-geometry.png)
+
+The head sits at the centre of the roof. For each pan angle (0° to 355° in 5° steps, 72 positions), it sweeps the tilt from straight down out to 65–80° in 5° steps and reads the distance at each step. Each reading becomes an (x, y, z) point on the grain. The last ring is extended linearly to the wall.
+
+A full scan is **936 to 1,152 measured points**, depending on the maximum tilt. The MATLAB code then adds Delaunay centroids for smoother plots, which brings the count to about 2,800–3,200. Those extra points are interpolated, not measured.
+
+The surface is triangulated, and the volume is the grain above the wall-edge height plus a full cylinder below it.
+
+## Field results
+
+### Removal test, July 2017
+
+The silo was scanned, then **29.3 t of wheat was drawn out and weighed on the weighbridge**, then the silo was scanned again. The 2017 code converted volume to mass at 0.85 t/m³:
+
+![Original 2017 result](media/figures/removal-test-original.png)
+
+> 3,425.26 m³ → 3,393.01 m³, so 27.42 t removed against 29.3 t weighed: **−6.43 %**.
+
+[python/reproduce.py](python/reproduce.py) re-runs this from the original `.mat` files and gets exactly the same numbers. It also tries a second volume method on the same two scans:
+
+| Data | Method | Removed (t) | Error vs 29.3 t |
+|------|--------|-------------|-----------------|
+| raw | convex hull (2017 method) | 27.42 | −6.4 % |
+| raw | height-field integral | 20.08 | −31.5 % |
+| "edited" | convex hull | 37.80 | +29.0 % |
+| "edited" | height-field integral | 32.15 | +9.7 % |
+
+![Sensitivity](media/figures/removal-test-sensitivity.png)
+
+The 2017 figure of about 6 % is real, but it should not be read as the scanner's accuracy. 29.3 t is the difference between two scans of about 2,900 t each, so a 1 % error in either scan is as large as the whole signal. A convex hull also bridges over any dip in the surface, while a height-field integral follows it.
+
+The removal test can't tell which method is right. It shows that one weighed test is not enough to claim an accuracy figure. The "edited" files are modified copies of the same two scans. What was changed was not recorded, and nobody remembers it today.
+
+### Repeated scans on 22 July 2017
+
+Nine scans were taken the same day with different maximum tilt angles. Recomputed with the same code, the inventory estimates range from **3,074 t to 3,306 t**, a spread of about ±3.6 %. That assumes no wheat moved between scans, which the notes don't confirm.
+
+The tonnages in the original file names (for example `2 t-2737-70deg`) are lower. The method behind them is not documented, so they are kept only as file names.
+
+![Before and after surfaces](media/figures/removal-test-surfaces.png)
+
+## What I would do differently today
+
+- **Do many weighed tests, not one.** Accuracy needs to come from repeated fill and removal tests against the weighbridge, with known density. One test only gives an anecdote.
+- **Report uncertainty, not a single number.** Show scan-to-scan spread, method spread and density uncertainty next to every result.
+- **Use a better sensor.** Cheap multi-zone time-of-flight and small LiDAR units now do in seconds what a pan-tilt head did in minutes. Dust is still the hard part.
+- **Fewer moving parts on the roof.** Generation 2 died of weight and generation 4 used an off-the-shelf mechanism. The mechanics were always the bottleneck, not the maths.
+- **Use version control from day one.** Half of this archive is `New folder`, `Edited…`, `…_OK` and `Backup (1) of…`.
+
+## Repository layout
+
+```
+labview/current/      LabVIEW 3DScanner project (main VI, comms, parsing, volume calculator)
+labview/v2014/        earlier version of the same VIs
+matlab/original/      2017 field-test scripts (Delaunay, volume, plots)
+matlab/pangan-era/    synthetic cone / funnel point clouds used to test the maths
+data/raw-scans/       9 field scans, 22 July 2017 (.mat)
+data/removal-test/    before/after scans of the 29.3 t removal test
+data/tilt-sweep/      earlier processing runs labelled 40–65 deg (points reach past the wall; purpose not recorded)
+data/manual-edits/    a 2017-07-03 scan and a copy with a "hole" inserted by hand
+data/csv/             every scan above as plain x,y,z CSV (generated)
+hardware/             Altium projects and Gerbers: BeagleBone Black hat, isolators, power supply, PTZ boards
+python/               reproduce.py: re-runs the volume calculations and makes the figures
+media/                site animations, renders, cross-section drawings, figures
+docs/                 traditional-methods study, RS-485 protocol, data notes
+```
+
+## Run it
+
+```bash
+pip install -r python/requirements.txt
+python python/reproduce.py --figures --csv
+```
+
+LabVIEW files need LabVIEW 2014 or later to open. The `.vi` files are binary, and screenshots of the block diagrams will be added.
+
+## Still to come
+
+- Photos and video of the generation-3 and generation-4 heads. Both units still exist.
+- Block-diagram screenshots of the LabVIEW application.
+
+## Credits and licences
+
+- **Pangan Electronic** worked on generation 1 and built the generation-3 head and its controller board. Their CAD files are not included.
+- `matlab/original/delaunay_surf.m` is © 2015 Will Robertson, under the BSD licence in its header.
+- `matlab/original/stlVolume2.m` is adapted from the divergence-theorem volume function on MATLAB File Exchange.
+- The BeagleBone Black footprint and schematic library in `hardware/` come from the BeagleBoard.org reference design (CC BY-SA 3.0).
+- The site animations and renders use satellite imagery from a public map service, captured in 2017, as the background.
+
+Licensing of this repository:
+- Code (`labview/`, `matlab/`, `python/`): [MIT](LICENSE).
+- Data, documents and media: [CC BY 4.0](LICENSE-CC-BY-4.0.md).
+- `hardware/`: CC BY-SA 3.0, to match the BeagleBone reference design it builds on.
+
+Behrang Montazerzohour, design, software and analysis, 2015–2018. Archive and re-analysis, 2026.

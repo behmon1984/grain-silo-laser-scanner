@@ -1,0 +1,12 @@
+[ProjectGroup]
+Version=1.0
+[Project1]
+ProjectPath=Top.PrjPCB
+[Project2]
+ProjectPath=Bottom.PrjPCB
+[Project3]
+ProjectPath=Hat.PrjPCB
+[Project4]
+ProjectPath=Hat\Hat2.PrjPCB
+[Project5]
+ProjectPath=PowerSupply.PrjPCB
