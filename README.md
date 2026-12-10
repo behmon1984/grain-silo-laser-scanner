@@ -29,7 +29,7 @@ The conclusion was that no single point can give the volume. You have to measure
 | 3 | **Pan-tilt laser scanner.** Pangan Electronic built the head. A laser distance meter sits in an arm that tilts up and down. The arm is fixed to a cylinder that pans about 355°. A controller board takes angle and move commands from the PC over RS-485 and returns distances ([protocol](docs/protocol.md)). | Installed on a silo and tested several times in July 2017. All field data in this repo comes from this head. |
 | 4 | **Speed-dome mechanism plus BeagleBone Black.** The pan-tilt mechanism and boards of a CCTV speed-dome camera, bought without the camera, with the laser meter inside. A BeagleBone Black with a custom hat drives the stepper motors. | Hardware designed and built ([hardware/](hardware/)). The BeagleBone software is not in this archive. |
 
-The software for generations 3 and 4 is a LabVIEW application ([labview/](labview/)). It drives the head, collects the points and calls MATLAB code for the triangulation and volume.
+The software for generations 3 and 4 is a LabVIEW application ([labview/](labview/)). It drives the head and collects the points. It also has two volume calculations of its own: a sector integral in LabVIEW MathScript, and a convex hull in a node that calls MATLAB. Both were recovered from the binary VIs in 2026 ([docs/labview-readout.md](docs/labview-readout.md)).
 
 ## How a scan works
 
@@ -51,14 +51,18 @@ The silo was scanned, then **29.3 t of wheat was drawn out and weighed on the we
 
 > 3,425.26 m³ → 3,393.01 m³, so 27.42 t removed against 29.3 t weighed: **−6.43 %**.
 
-[python/reproduce.py](python/reproduce.py) re-runs this from the original `.mat` files and gets exactly the same numbers. It also tries a second volume method on the same two scans:
+[python/reproduce.py](python/reproduce.py) re-runs this from the original `.mat` files and gets exactly the same numbers. It also runs two other volume methods on the same two scans. One of them, the sector integral, is the one built into the 2017 LabVIEW field software:
 
 | Data | Method | Removed (t) | Error vs 29.3 t |
 |------|--------|-------------|-----------------|
-| raw | convex hull (2017 method) | 27.42 | −6.4 % |
-| raw | height-field integral | 20.08 | −31.5 % |
+| raw | convex hull (2017 MATLAB analysis) | 27.42 | −6.4 % |
+| raw | height-field integral (2026) | 20.08 | −31.5 % |
+| raw | sector integral (2017 LabVIEW software) | 20.15 | −31.2 % |
 | "edited" | convex hull | 37.80 | +29.0 % |
 | "edited" | height-field integral | 32.15 | +9.7 % |
+| "edited" | sector integral | 31.45 | +7.3 % |
+
+So the field software itself held two answers to the same test, about 27 t and about 20 t. The chart below shows the convex-hull and height-field results.
 
 ![Sensitivity](media/figures/removal-test-sensitivity.png)
 
@@ -70,7 +74,7 @@ The removal test can't tell which method is right. It shows that one weighed tes
 
 Nine scans were taken the same day with different maximum tilt angles. Recomputed with the same code, the inventory estimates range from **3,074 t to 3,306 t**, a spread of about ±3.6 %. That assumes no wheat moved between scans, which the notes don't confirm.
 
-The tonnages in the original file names (for example `2 t-2737-70deg`) are lower. The method behind them is not documented, so they are kept only as file names.
+The tonnages in the original file names (for example `2 t-2737-70deg`) are lower. They come from the LabVIEW sector integral at 0.75 t/m³: that reproduces 6 of the 9 file names to within 0.5 t. `0Origin 3225`, `3 t-2936` and `4 t-2932` don't match, and the reason is unknown. So the archive itself uses two densities, 0.75 and 0.85 t/m³. That 13 % gap is larger than the 6.4 % error above. The 0.75 is inferred from the fit, not read from the VI.
 
 ![Before and after surfaces](media/figures/removal-test-surfaces.png)
 
@@ -86,7 +90,7 @@ The tonnages in the original file names (for example `2 t-2737-70deg`) are lower
 
 ```
 labview/current/      LabVIEW 3DScanner project (main VI, comms, parsing, volume calculator)
-labview/v2014/        earlier version of the same VIs
+labview/v2014/        earlier version of the same VIs (LabVIEW 2014; current/ is LabVIEW 2016)
 matlab/original/      2017 field-test scripts (Delaunay, volume, plots)
 matlab/pangan-era/    synthetic cone / funnel point clouds used to test the maths
 data/raw-scans/       9 field scans, 22 July 2017 (.mat)
@@ -97,7 +101,7 @@ data/csv/             every scan above as plain x,y,z CSV (generated)
 hardware/             Altium projects and Gerbers: BeagleBone Black hat, isolators, power supply, PTZ boards
 python/               reproduce.py: re-runs the volume calculations and makes the figures
 media/                site animations, renders, cross-section drawings, figures
-docs/                 traditional-methods study, RS-485 protocol, data notes
+docs/                 traditional-methods study, RS-485 protocol, data notes, LabVIEW readout
 ```
 
 ## Run it
@@ -107,7 +111,7 @@ pip install -r python/requirements.txt
 python python/reproduce.py --figures --csv
 ```
 
-LabVIEW files need LabVIEW 2014 or later to open. The `.vi` files are binary, and screenshots of the block diagrams will be added.
+`labview/v2014/` opens in LabVIEW 2014 or later, `labview/current/` in LabVIEW 2016 or later. Without LabVIEW, [docs/labview-readout.md](docs/labview-readout.md) lists what each VI calls, its labels and the full MathScript source, extracted with [pylabview](https://github.com/mefistotelis/pylabview). The top-level `3DScanner.vi` could not be read that way.
 
 ## Still to come
 
