@@ -6,7 +6,7 @@ Usage:
     python python/reproduce.py --figures  # also writes PNGs to media/figures/
     python python/reproduce.py --csv      # also exports every scan to data/csv/
 
-Two volume methods are compared:
+Three volume methods are compared:
 
 * ``hull``: what the 2017 MATLAB code did (viewANDvolume_org.m). Points are shifted so the
   wall-edge point sits at z=0, a 3-D convex hull of the surface is taken, and a cylinder
@@ -14,6 +14,13 @@ Two volume methods are compared:
 * ``surface``: integrate the height field directly. Triangulate in (x, y), and sum
   triangle area x mean height (the same idea as stlVolume2.m). This follows a crater
   instead of bridging over it, which is what a convex hull does.
+* ``sector``: what the LabVIEW field software did (MathScript node in VolumeCalculator.vi,
+  recovered with pylabview, see docs/labview-readout.md). Each ray (one pan position) is a
+  radial profile; its last point is extended linearly to the wall; the profile above the
+  wall-edge height is integrated as a piecewise-linear solid of revolution over a 5 degree
+  sector, and a cylinder up to the wall-edge height is added underneath.
+
+The tonnages in the 22 July 2017 file names match ``sector`` at 0.75 t/m3 for 6 of 9 scans.
 
 All lengths are metres. The silo is R = 9.165 m; bulk density is taken as 0.85 t/m3,
 as in the original code.
@@ -33,6 +40,8 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 R_SILO = 9.165  # m
 DENSITY = 0.85  # t/m3, value used in run_70deg.m
+DENSITY_FILENAMES = 0.75  # t/m3, inferred: reproduces 6 of 9 file-name tonnages with ``sector``
+PAN_STEP_DEG = 5.0
 REMOVED_T = 29.3  # t, weighbridge figure for the removal test
 
 
@@ -40,8 +49,31 @@ def _flat(*arrays):
     return [np.ravel(a).astype(float) for a in arrays]
 
 
+def sector_volume(x, y, z, dia_count: int, step_deg: float = PAN_STEP_DEG) -> float:
+    """Port of the MathScript in VolumeCalculator.vi (LabVIEW field software), in m3.
+
+    Not ported: the zero-row removal and the HorizStep == 0 branch (custom sector angles).
+    No scan in data/ has zero rows, and all were taken with a 5 degree pan step.
+    """
+    x, y, z = _flat(x, y, z)
+    total = 0.0
+    for k in range(len(x) // dia_count):
+        sl = slice(k * dia_count, (k + 1) * dia_count)
+        r, h = np.hypot(x[sl], y[sl]), z[sl].copy()
+        a_end = (h[-2] - h[-3]) / (r[-2] - r[-3])  # extend the last ring linearly to the wall
+        b_end = -a_end * r[-2] + h[-2]
+        r[-1], h[-1] = R_SILO, a_end * R_SILO + b_end
+        dz = h - h[-1]
+        a = (dz[1:] - dz[:-1]) / (r[1:] - r[:-1])
+        b = -a * r[:-1] + dz[:-1]
+        prim = lambda q: a * q**3 / 3 + b * q**2 / 2  # integral of (a r + b) r dr
+        total += np.radians(step_deg) * np.sum(prim(r[1:]) - prim(r[:-1]))
+        total += np.pi * R_SILO**2 * h[-1] * step_deg / 360
+    return total
+
+
 def volumes(x, y, z, dia_count: int) -> dict:
-    """Return hull and surface volumes (m3) for one scan."""
+    """Return hull, surface and sector volumes (m3) for one scan."""
     x, y, z = _flat(x, y, z)
     z_edge = z[dia_count - 1]  # last point of the first ray = wall
     pts = np.c_[x, y, z - z_edge]
@@ -55,7 +87,8 @@ def volumes(x, y, z, dia_count: int) -> dict:
     mean_h = (a[:, 2] + b[:, 2] + c[:, 2]) / 3
     surface = abs(mean_h @ area_z) + cylinder
 
-    return {"z_edge": z_edge, "hull": hull, "surface": surface, "n": len(x)}
+    sector = sector_volume(x, y, z, dia_count)
+    return {"z_edge": z_edge, "hull": hull, "surface": surface, "sector": sector, "n": len(x)}
 
 
 def removal_test() -> list[dict]:
@@ -64,7 +97,7 @@ def removal_test() -> list[dict]:
         d = sio.loadmat(DATA / "removal-test" / name)
         before = volumes(d["Xs"], d["Ys"], d["Zs"], int(d["dia_countS"].item()))
         after = volumes(d["Xr"], d["Yr"], d["Zr"], int(d["dia_countR"].item()))
-        for method in ("hull", "surface"):
+        for method in ("hull", "surface", "sector"):
             dv = before[method] - after[method]
             t = dv * DENSITY
             rows.append({
@@ -76,6 +109,13 @@ def removal_test() -> list[dict]:
                 "error_pct": (t - REMOVED_T) / REMOVED_T * 100,
             })
     return rows
+
+
+def _name_tonnage(stem: str):
+    import re
+
+    m = re.search(r"(\d{4})-\d{2}deg", stem)
+    return int(m.group(1)) if m else None
 
 
 def raw_scans() -> list[dict]:
@@ -91,6 +131,9 @@ def raw_scans() -> list[dict]:
             "rings": int(d["dia_count"].item()),
             "hull_t": v["hull"] * DENSITY,
             "surface_t": v["surface"] * DENSITY,
+            "sector_t": v["sector"] * DENSITY,
+            "sector_t075": v["sector"] * DENSITY_FILENAMES,
+            "name_t": _name_tonnage(f.stem),
         })
     return rows
 
@@ -201,14 +244,19 @@ def main() -> None:
               f"{r['removed_t']:10.2f} {r['error_pct']:+7.1f}%")
 
     print("\nRaw scans of 1396-04-31 (2017-07-22): total inventory estimate")
-    print(f"{'file':34} {'points':>6} {'rings':>5} {'hull t':>8} {'surface t':>9}")
+    print(f"(hull, surface, sector at {DENSITY} t/m3; last two columns: sector at {DENSITY_FILENAMES} t/m3 "
+          "and the tonnage in the file name)")
+    print(f"{'file':34} {'points':>6} {'rings':>5} {'hull t':>8} {'surface t':>9} {'sector t':>8} "
+          f"{'sec@0.75':>8} {'name t':>6}")
     for r in raw_scans():
-        print(f"{r['file']:34} {r['points']:6d} {r['rings']:5d} {r['hull_t']:8.0f} {r['surface_t']:9.0f}")
+        name_t = f"{r['name_t']:6d}" if r["name_t"] else f"{'-':>6}"
+        print(f"{r['file']:34} {r['points']:6d} {r['rings']:5d} {r['hull_t']:8.0f} {r['surface_t']:9.0f} "
+              f"{r['sector_t']:8.0f} {r['sector_t075']:8.1f} {name_t}")
 
     if args.csv:
         export_csv()
     if args.figures:
-        figures(rows)
+        figures([r for r in rows if r["method"] != "sector"])  # chart keeps the published 4 bars
 
 
 if __name__ == "__main__":
