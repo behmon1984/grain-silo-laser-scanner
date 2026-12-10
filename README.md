@@ -43,9 +43,9 @@ The surface is triangulated, and the volume is the grain above the wall-edge hei
 
 ## Field results
 
-### Removal test, July 2017
+### Removal test, 22 July 2017
 
-The silo was scanned, then **29.3 t of wheat was drawn out and weighed on the weighbridge**, then the silo was scanned again. The 2017 code converted volume to mass at 0.85 t/m³:
+The silo was scanned, then **29.3 t of wheat was drawn out and weighed on the weighbridge**, then the silo was scanned again. The two scans are scans 7 and 2 of the nine taken that day; their file times raise a question about the order ([docs/data.md](docs/data.md#removal-test-files)). The 2017 code converted volume to mass at 0.85 t/m³:
 
 ![Original 2017 result](media/figures/removal-test-original.png)
 
@@ -74,7 +74,7 @@ The removal test can't tell which method is right. It shows that one weighed tes
 
 Nine scans were taken the same day with different maximum tilt angles. Recomputed with the same code, the inventory estimates range from **3,074 t to 3,306 t**, a spread of about ±3.6 %. That assumes no wheat moved between scans, which the notes don't confirm.
 
-The tonnages in the original file names (for example `2 t-2737-70deg`) are lower. They come from the LabVIEW sector integral at 0.75 t/m³: that reproduces 6 of the 9 file names to within 0.5 t. `0Origin 3225`, `3 t-2936` and `4 t-2932` don't match, and the reason is unknown. So the archive itself uses two densities, 0.75 and 0.85 t/m³. That 13 % gap is larger than the 6.4 % error above. The 0.75 is inferred from the fit, not read from the VI.
+The tonnages in the original file names (for example `2 t-2737-70deg`) are lower. They come from the LabVIEW sector integral at 0.75 t/m³: that reproduces 6 of the 9 file names to within 0.5 t. `0Origin 3225`, `3 t-2936` and `4 t-2932` don't match, and the reason is unknown. So the archive itself uses two densities, 0.75 and 0.85 t/m³, on the same scans of the same stock. Density was typed in, not measured, and that 13 % gap is larger than the 6.4 % error above. The 0.75 is inferred from the fit, not read from the VI.
 
 ![Before and after surfaces](media/figures/removal-test-surfaces.png)
 
