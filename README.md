@@ -24,10 +24,10 @@ The conclusion was that no single point can give the volume. You have to measure
 
 | # | Idea | What happened |
 |---|------|---------------|
-| 1 | **Electromechanical plumb bob.** A motor lowers a weight on a steel cable from the roof. When the weight lands on the grain, its load leaves the cable. A spring arm detects this and stops the motor at once. The cable runs over a pulley with an encoder, so the paid-out length gives the distance to the grain. | Built with **Pangan Electronic** and installed on a steel silo. It worked, at about 2 cm accuracy. But it was slow and it measured one point. It later became [Mizan](https://github.com/behmon1984/mizan-flour-silo-level-meter), a level meter for dusty flour silos. |
+| 1 | **Electromechanical plumb bob.** A motor lowers a weight on a steel cable from the roof. When the weight lands on the grain, its load leaves the cable. A spring arm detects this and stops the motor at once. The cable runs over a pulley with an encoder, so the paid-out length gives the distance to the grain. | My own design ([Mizan](https://github.com/behmon1984/mizan-flour-silo-level-meter): SolidWorks mechanics, Delta PLC). After several attempts it still did not reach the accuracy I wanted. I then found that **Pangan Electronic** had built the same kind of device, borrowed one of their units (without drawings or documents), tested it and returned it. Both were slow and measured one point. Mizan later became [a level meter](https://github.com/behmon1984/mizan-flour-silo-level-meter) for dusty flour silos. |
 | 2 | **Plumb bob on a rail.** Carry the whole unit along a lead screw across the radius and measure at several points. | Never built. The unit was too heavy for a roof-mounted lead screw. |
 | 3 | **Pan-tilt laser scanner.** Pangan Electronic built the head. A laser distance meter sits in an arm that tilts up and down. The arm is fixed to a cylinder that pans about 355°. A controller board takes angle and move commands from the PC over RS-485 and returns distances ([protocol](docs/protocol.md)). | Installed on a silo and tested several times in July 2017. All field data in this repo comes from this head. |
-| 4 | **Speed-dome mechanism plus BeagleBone Black.** The pan-tilt mechanism and boards of a CCTV speed-dome camera, bought without the camera, with the laser meter inside. A BeagleBone Black with a custom hat drives the stepper motors. | Hardware designed and built ([hardware/](hardware/)). The BeagleBone software is not in this archive. |
+| 4 | **Speed-dome mechanism plus BeagleBone Black.** The pan-tilt mechanism and boards of a CCTV speed-dome housing, bought from China without the camera, with the laser meter inside. A BeagleBone Black with a custom hat drives the stepper motors. | Hardware designed and built ([hardware/](hardware/)). The BeagleBone software is not in this archive. |
 
 The software for generations 3 and 4 is a LabVIEW application ([labview/](labview/)). It drives the head and collects the points. It also has two volume calculations of its own: a sector integral in LabVIEW MathScript, and a convex hull in a node that calls MATLAB. Both were recovered from the binary VIs in 2026 ([docs/labview-readout.md](docs/labview-readout.md)).
 
@@ -120,7 +120,7 @@ python python/reproduce.py --figures --csv
 
 ## Credits and licences
 
-- **Pangan Electronic** worked on generation 1 and built the generation-3 head and its controller board. Their CAD files are not included.
+- **Pangan Electronic** lent a unit of their electromechanical level gauge for testing during generation 1, and designed and built the generation-3 pan-tilt head and its controller board. Their CAD files are not included.
 - `matlab/original/delaunay_surf.m` is © 2015 Will Robertson, under the BSD licence in its header.
 - `matlab/original/stlVolume2.m` is adapted from the divergence-theorem volume function on MATLAB File Exchange.
 - The BeagleBone Black footprint and schematic library in `hardware/` come from the BeagleBoard.org reference design (CC BY-SA 3.0).
