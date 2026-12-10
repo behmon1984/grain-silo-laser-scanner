@@ -45,7 +45,7 @@ The surface is triangulated, and the volume is the grain above the wall-edge hei
 
 ### Removal test, 22 July 2017
 
-The silo was scanned, then **29.3 t of wheat was drawn out and weighed on the weighbridge**, then the silo was scanned again. The two scans are scans 7 and 2 of the nine taken that day; their file times raise a question about the order ([docs/data.md](docs/data.md#removal-test-files)). The 2017 code converted volume to mass at 0.85 t/m³:
+The silo was scanned, **29.3 t of wheat was moved through the weighbridge**, and the silo was scanned again. The 2017 analysis treats it as a removal. The two scans are scans 7 and 2 of the nine taken that day, and their file times suggest the 29.3 t may have been loaded back in rather than drawn out. Nobody remembers which ([docs/data.md](docs/data.md#removal-test-files)). The size of the change, and so every error figure below, is the same either way. The 2017 code converted volume to mass at 0.85 t/m³:
 
 ![Original 2017 result](media/figures/removal-test-original.png)
 

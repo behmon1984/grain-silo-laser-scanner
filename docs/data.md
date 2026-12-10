@@ -43,10 +43,15 @@ exactly 1.000 m (x and y unchanged). A uniform shift does not change the volume 
 | `Xs/Ys/Zs`, `settle-70deg.mat` ("before") | `7 v-2755-70deg.mat` | 2017-07-22 13:33 |
 | `Xr/Yr/Zr`, `removal-70deg.mat` ("after") | `2 t-2737-70deg.mat` | 2017-07-22 13:03 |
 
-The "after" scan was saved 30 minutes before the "before" scan. Either the file times do not
-match the scan times, or the wheat was loaded in between, not drawn out. The size of the
-change is the same either way, but the archive does not settle the direction. The `t` scans
-(1–5) were saved at 12:58–13:08 and the `v` scans (6–8) at 13:31–13:37.
+The "after" scan was saved 30 minutes before the "before" scan. The letters may explain it:
+if `t` stands for *takhliye* (unloading) and `v` for *varize* (loading), wheat was drawn out
+before the `t` scans (1–5, saved 12:58–13:08) and put back before the `v` scans (6–8,
+13:31–13:37). The removal test would then compare the silo before and after the wheat was
+loaded back in. Behrang remembers one unloading and one reloading on the same silo but not
+the order, and the letters are not documented. The volume rises from `t` to `v` in the 70°
+and 75° pairs (sector integral: 3,103 → 3,123 t and 3,036 → 3,064 t at 0.85 t/m³) but falls
+in the 65° pair (3,239 and 3,259 → 3,074 t). So the direction stays open. The size of the
+change is the same either way.
 
 ## Density
 
